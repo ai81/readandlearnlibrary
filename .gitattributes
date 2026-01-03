@@ -1,1 +1,2 @@
+fr/Quran_87912_87912.epub filter=lfs diff=lfs merge=lfs -text
 *.epub filter=lfs diff=lfs merge=lfs -text
