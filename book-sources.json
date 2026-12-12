@@ -7697,6 +7697,459 @@
       "translator": "Eve Mekhlis",
       "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg",
       "illustrator": "Rob Owen"
+    },
+    {
+      "path": "es/pg-55206.epub",
+      "title": "Fábulas",
+      "author": "Félix María Samaniego",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/55206",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Поэзия и легенды",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/55206"
+    },
+    {
+      "path": "es/pg-10825.epub",
+      "title": "La Navidad en las montañas",
+      "author": "Ignacio Manuel Altamirano",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/10825",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1871",
+      "coverSource": "https://www.gutenberg.org/ebooks/10825"
+    },
+    {
+      "path": "es/pg-13507.epub",
+      "title": "Cuentos de amor de locura y de muerte",
+      "author": "Horacio Quiroga",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/13507",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Ужасы и мистика"
+      ],
+      "year": "1917",
+      "coverSource": "https://www.gutenberg.org/ebooks/13507"
+    },
+    {
+      "path": "es/pg-19898.epub",
+      "title": "La Edad de Oro",
+      "author": "José Martí",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/19898",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Детская литература"
+      ],
+      "year": "1889",
+      "coverSource": "https://www.gutenberg.org/ebooks/19898"
+    },
+    {
+      "path": "es/pg-21282.epub",
+      "title": "Tradiciones peruanas",
+      "author": "Ricardo Palma",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/21282",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и легенды"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/21282"
+    },
+    {
+      "path": "es/pg-62564.epub",
+      "title": "Oasis en la vida",
+      "author": "Juana Manuela Gorriti",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/62564",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "year": "1888",
+      "coverSource": "https://www.gutenberg.org/ebooks/62564"
+    },
+    {
+      "path": "es/pg-26929.epub",
+      "title": "Cuentos de mi tiempo",
+      "author": "Jacinto Octavio Picón",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/26929",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Любовь и драма"
+      ],
+      "year": "1895",
+      "coverSource": "https://www.gutenberg.org/ebooks/26929"
+    },
+    {
+      "path": "es/pg-79262.epub",
+      "title": "Parábolas",
+      "author": "José Enrique Rodó",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/79262",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/79262"
+    },
+    {
+      "path": "es/pg-28002.epub",
+      "title": "Electra",
+      "author": "Benito Pérez Galdós",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/28002",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Поэзия и драматургия"
+      ],
+      "year": "1901",
+      "coverSource": "https://www.gutenberg.org/ebooks/28002"
+    },
+    {
+      "path": "es/pg-67248.epub",
+      "title": "El clavo",
+      "author": "Pedro Antonio de Alarcón",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/67248",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Приключения и детективы"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/67248"
+    },
+    {
+      "path": "es/pg-14944.epub",
+      "title": "La barraca",
+      "author": "Vicente Blasco Ibáñez",
+      "language": "es",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/14944",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Любовь и драма"
+      ],
+      "year": "1898",
+      "coverSource": "https://www.gutenberg.org/ebooks/14944"
+    },
+    {
+      "path": "es/pg-66373.epub",
+      "title": "Reglas y consejos sobre investigación científica",
+      "author": "Santiago Ramón y Cajal",
+      "language": "es",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/66373",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Научно-популярная литература",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/66373"
+    },
+    {
+      "path": "es/pg-51870.epub",
+      "title": "Peregrinaciones",
+      "author": "Rubén Darío",
+      "language": "es",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/51870",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия"
+      ],
+      "year": "1901",
+      "coverSource": "https://www.gutenberg.org/ebooks/51870"
+    },
+    {
+      "path": "es/pg-75126.epub",
+      "title": "Sab",
+      "author": "Gertrudis Gómez de Avellaneda",
+      "language": "es",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/75126",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "year": "1841",
+      "coverSource": "https://www.gutenberg.org/ebooks/75126"
+    },
+    {
+      "path": "es/pg-65689.epub",
+      "title": "Las fuerzas extrañas",
+      "author": "Leopoldo Lugones",
+      "language": "es",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/65689",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика",
+        "Ужасы и мистика"
+      ],
+      "year": "1906",
+      "coverSource": "https://www.gutenberg.org/ebooks/65689"
+    },
+    {
+      "path": "es/pg-50341.epub",
+      "title": "Cantos de vida y esperanza",
+      "author": "Rubén Darío",
+      "language": "es",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/50341",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и легенды"
+      ],
+      "year": "1905",
+      "coverSource": "https://www.gutenberg.org/ebooks/50341"
+    },
+    {
+      "path": "es/pg-33267.epub",
+      "title": "Facundo",
+      "author": "Domingo Faustino Sarmiento",
+      "language": "es",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/33267",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "year": "1845",
+      "coverSource": "https://www.gutenberg.org/ebooks/33267"
+    },
+    {
+      "path": "es/pg-49013.epub",
+      "title": "La venganza de don Mendo",
+      "author": "Pedro Muñoz Seca",
+      "language": "es",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/49013",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "year": "1918",
+      "coverSource": "https://www.gutenberg.org/ebooks/49013"
+    },
+    {
+      "path": "es/pg-18005.epub",
+      "title": "Los pazos de Ulloa",
+      "author": "Emilia Pardo Bazán",
+      "language": "es",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/18005",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Любовь и драма"
+      ],
+      "year": "1886",
+      "coverSource": "https://www.gutenberg.org/ebooks/18005"
+    },
+    {
+      "path": "es/ws-el-matadero.epub",
+      "title": "El matadero",
+      "author": "Esteban Echeverría",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://es.wikisource.org/w/index.php?title=El_matadero&oldid=1393104",
+      "rights": "Dominio público (texto original); transcripción de Wikisource, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "year": "1871"
+    },
+    {
+      "path": "es/sbc-0001.epub",
+      "title": "Un hombre muy alto",
+      "author": "Cornelius Gulere",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0001_un-hombre-muy-alto.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Karina Vásquez",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0001/01.jpg",
+      "illustrator": "Catherine Groenewald"
+    },
+    {
+      "path": "es/sbc-0004.epub",
+      "title": "La cabra, el perro y la vaca",
+      "author": "Fabian Wakholi",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0004_la-cabra-el-perro-y-la-vaca.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Karina Vásquez",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0004/01.jpg",
+      "illustrator": "Marleen Visser, Ingrid Schechter"
+    },
+    {
+      "path": "es/sbc-0095.epub",
+      "title": "¡Zama es genial!",
+      "author": "Michael Oguttu",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0095_zama-es-genial.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Karina Vásquez",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg",
+      "illustrator": "Vusi Malindi"
+    },
+    {
+      "path": "es/sbc-0210.epub",
+      "title": "Tingi y las vacas",
+      "author": "Ingrid Schechter",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0210_tingi-y-las-vacas.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Espen Stranger-Johannessen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg",
+      "illustrator": "Ingrid Schechter"
+    },
+    {
+      "path": "es/sbc-0296.epub",
+      "title": "Tom, el vendedor de plátanos",
+      "author": "Humphreys Odunga",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0296_tom-el-vendedor-de-platanos.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Karina Vásquez",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg",
+      "illustrator": "Zablon Alex Nguku"
+    },
+    {
+      "path": "es/sbc-0302.epub",
+      "title": "El fuego",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "es",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0302_el-fuego.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Espen Stranger-Johannessen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg",
+      "illustrator": "Rob Owen"
+    },
+    {
+      "path": "es/sbc-0327.epub",
+      "title": "Contando animales",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "es",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0327_contando-animales.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Espen Stranger-Johannessen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg",
+      "illustrator": "Rob Owen"
+    },
+    {
+      "path": "es/sbc-0342.epub",
+      "title": "Castigo",
+      "author": "Adelheid Marie Bwire",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0342_castigo.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Karina Vásquez",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg",
+      "illustrator": "Melany Pietersen"
     }
   ]
 }
