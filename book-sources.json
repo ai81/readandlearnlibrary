@@ -12392,6 +12392,1046 @@
       "latestOriginalYear": 849,
       "sourceName": "Vicifons / Wikisource",
       "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/sbc-0327.epub",
+      "title": "동물을 세다",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "ko",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0327_%EB%8F%99%EB%AC%BC%EC%9D%84-%EC%84%B8%EB%8B%A4.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Scarlet Kim (김새봄)",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0087.epub",
+      "title": "나는 책 읽기를 좋아해요!",
+      "author": "Letta Machoga",
+      "language": "ko",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0087_%EB%82%98%EB%8A%94-%EC%B1%85-%EC%9D%BD%EA%B8%B0%EB%A5%BC-%EC%A2%8B%EC%95%84%ED%95%B4%EC%9A%94.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Michelle Kim",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0087/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0095.epub",
+      "title": "자마는 대단해요!",
+      "author": "Michael Oguttu",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0095_%EC%9E%90%EB%A7%88%EB%8A%94-%EB%8C%80%EB%8B%A8%ED%95%B4%EC%9A%94.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Michelle Kim",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0156.epub",
+      "title": "배고픈 악어",
+      "author": "Christian G.",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0156_%EB%B0%B0%EA%B3%A0%ED%94%88-%EC%95%85%EC%96%B4.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Michelle Kim",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0296.epub",
+      "title": "바나나 장수 톰",
+      "author": "Humphreys Odunga",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0296_%EB%B0%94%EB%82%98%EB%82%98-%EC%9E%A5%EC%88%98-%ED%86%B0.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Jong Yong Park",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0210.epub",
+      "title": "틴지와 소들",
+      "author": "Ingrid Schechter",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0210_%ED%8B%B4%EC%A7%80%EC%99%80-%EC%86%8C%EB%93%A4.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Michelle Kim",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0342.epub",
+      "title": "벌",
+      "author": "Adelheid Marie Bwire",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0342_%EB%B2%8C.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Jong Yong Park",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0089.epub",
+      "title": "칼라이는 식물에게 말해요",
+      "author": "Ursula Nafula",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0089_%EC%B9%BC%EB%9D%BC%EC%9D%B4%EB%8A%94-%EC%8B%9D%EB%AC%BC%EC%97%90%EA%B2%8C-%EB%A7%90%ED%95%B4%EC%9A%94.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Jong Yong Park",
+      "illustrator": "Jesse Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0089/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0111.epub",
+      "title": "하마는 왜 털이 없을까요?",
+      "author": "Basilio Gimo, David Ker",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0111_%ED%95%98%EB%A7%88%EB%8A%94-%EC%99%9C-%ED%84%B8%EC%9D%B4-%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Michelle Kim",
+      "illustrator": "Carol Liddiment",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0111/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0141.epub",
+      "title": "닭과 지네",
+      "author": "Winny Asara",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0141_%EB%8B%AD%EA%B3%BC-%EC%A7%80%EB%84%A4.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Michelle Kim",
+      "illustrator": "Magriet Brink",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0141/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0201.epub",
+      "title": "당나귀 아이",
+      "author": "Lindiwe Matshikiza",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0201_%EB%8B%B9%EB%82%98%EA%B7%80-%EC%95%84%EC%9D%B4-.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Michelle Kim",
+      "illustrator": "Meghan Judge",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0201/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/sbc-0243.epub",
+      "title": "할머니와 함께하는 휴가",
+      "author": "Violet Otieno",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0243_%ED%95%A0%EB%A8%B8%EB%8B%88%EC%99%80-%ED%95%A8%EA%BB%98%ED%95%98%EB%8A%94-%ED%9C%B4%EA%B0%80.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Scarlet Kim (김새봄)",
+      "illustrator": "Catherine Groenewald",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0243/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0327.epub",
+      "title": "لِنَعُدَّ الحَيَوَانَاتِ",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "ar",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0327_%D9%84%D9%90%D9%86%D9%8E%D8%B9%D9%8F%D8%AF%D9%91%D9%8E-%D8%A7%D9%84%D8%AD%D9%8E%D9%8A%D9%8E%D9%88%D9%8E%D8%A7%D9%86%D9%8E%D8%A7%D8%AA%D9%90.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0008.epub",
+      "title": "مَاذَا تَفْعَلُ؟",
+      "author": "Nina Orange",
+      "language": "ar",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0008_%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D9%8E%D9%81%D9%92%D8%B9%D9%8E%D9%84%D9%92%D8%9F.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Heba Tesheh, Maaouia Haj Mabrouk",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0008/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0095.epub",
+      "title": "زَامَا المُمَيَّزةْ!",
+      "author": "Michael Oguttu",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0095_-%D8%B2%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D9%8F%D9%85%D9%8E%D9%8A%D9%91%D9%8E%D8%B2%D8%A9%D9%92.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Heba Tesheh, Maaouia Haj Mabrouk",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0156.epub",
+      "title": "التِّمْسَاحُ الجَائِعُ",
+      "author": "Christian G.",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0156_%D8%A7%D9%84%D8%AA%D9%90%D9%91%D9%85%D9%92%D8%B3%D8%A7%D8%AD%D9%8F-%D8%A7%D9%84%D8%AC%D8%A7%D8%A6%D9%90%D8%B9.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Hanadi Traifeh, Maaouia Haj Mabrouk",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0296.epub",
+      "title": "تُومْ، بَائِعُ المَوْزِ",
+      "author": "Humphreys Odunga",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0296_%D8%AA%D9%8F%D9%88%D9%85%D9%92%D8%8C-%D8%A8%D9%8E%D8%A7%D8%A6%D9%90%D8%B9%D9%8F-%D8%A7%D9%84%D9%85%D9%8E%D9%88%D9%92%D8%B2%D9%90.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0210.epub",
+      "title": "تِينْغِي وَ البَقَرُ",
+      "author": "Ingrid Schechter",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0210_%D8%AA%D9%8A%D9%86%D8%BA%D9%8A-%D9%88%D9%8E-%D8%A7%D9%84%D8%A8%D9%8E%D9%82%D9%8E%D8%B1%D9%8F.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Heba Tesheh, Maaouia Haj Mabrouk",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0342.epub",
+      "title": "العِقَابُ",
+      "author": "Adelheid Marie Bwire",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0342_%D8%A7%D9%84%D8%B9%D9%90%D9%82%D8%A7%D8%A8.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Heba Tesheh, Maaouia Haj Mabrouk",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0089.epub",
+      "title": "خَلَايْ تَتَحَدَّثُ إِلَى النَّبَاتَاتِ",
+      "author": "Ursula Nafula",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0089_%D8%AE%D9%8E%D9%84%D8%A7%D9%8A-%D8%AA%D9%8E%D8%AA%D9%8E%D8%AD%D9%8E%D8%AF%D9%8E%D8%AB%D9%8F-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%86%D9%8E%D8%A8%D8%A7%D8%AA%D8%A7%D8%AA%D9%90.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Heba Tesheh, Maaouia Haj Mabrouk",
+      "illustrator": "Jesse Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0089/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0141.epub",
+      "title": "الدجاجة والدودة",
+      "author": "Winny Asara",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0141_-%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%AF%D8%A9-.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Abrar Wafa",
+      "illustrator": "Magriet Brink",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0141/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0201.epub",
+      "title": "صغير الحمار",
+      "author": "Lindiwe Matshikiza",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0201_%D8%B5%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D8%B1.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Meghan Judge",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0201/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0243.epub",
+      "title": "في عطلة مع الجدة",
+      "author": "Violet Otieno",
+      "language": "ar",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0243_%D9%81%D9%8A-%D8%B9%D8%B7%D9%84%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%AC%D8%AF%D8%A9.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Catherine Groenewald",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0243/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0262.epub",
+      "title": "ماقزوي",
+      "author": "Lesley Koyi",
+      "language": "ar",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0262_%D9%85%D8%A7%D9%82%D8%B2%D9%88%D9%8A.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0262/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0337.epub",
+      "title": "أَطْفَالُ الشَّمْعِ",
+      "author": "Southern African Folktale",
+      "language": "ar",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0337_%D8%A3%D8%B7%D9%81%D8%A7%D9%84%D9%8F-%D8%A7%D9%84%D8%B4%D9%85%D8%B9-.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Abrar Wafa, Maaouia Haj Mabrouk",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0337/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0006.epub",
+      "title": "أنانسي و الحكمة",
+      "author": "Ghanaian folktale",
+      "language": "ar",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0006_%D8%A3%D9%86%D8%A7%D9%86%D8%B3%D9%8A-%D9%88-%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Abrar Wafa",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0006/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0294.epub",
+      "title": "موز جدتي",
+      "author": "Ursula Nafula",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0294_%D9%85%D9%88%D8%B2-%D8%AC%D8%AF%D8%AA%D9%8A.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Catherine Groenewald",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0294/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ar/sbc-0315.epub",
+      "title": "أغنية سكيما",
+      "author": "Ursula Nafula",
+      "language": "ar",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0315_%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%B3%D9%83%D9%8A%D9%85%D8%A7.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Peris Wachuka",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0315/01.jpg",
+      "sourceName": "Storybooks Canada"
+    },
+    {
+      "path": "ko/ws-dongmureul-wihayeo.epub",
+      "title": "동무를 위하여",
+      "author": "방정환",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=263593",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература",
+        "Рассказы и басни"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1927",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-bom-bom.epub",
+      "title": "봄봄",
+      "author": "김유정",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=458652",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни",
+        "Юмор и сатира"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1935",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-dongbaekkkot.epub",
+      "title": "동백꽃",
+      "author": "김유정",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=465103",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни",
+        "Юмор и сатира"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1936",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-unsu-joeun-nal.epub",
+      "title": "운수 좋은 날",
+      "author": "현진건",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=468924",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни",
+        "Любовь и драма"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1924",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-memilkkot.epub",
+      "title": "메밀꽃 필 무렵",
+      "author": "이효석",
+      "language": "ko",
+      "cefr": "C1",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=426852",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1936",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-nalgae.epub",
+      "title": "날개",
+      "author": "이상",
+      "language": "ko",
+      "cefr": "C1",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=221326",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни",
+        "Любовь и драма"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1936",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-ogamdo.epub",
+      "title": "오감도",
+      "author": "이상",
+      "language": "ko",
+      "cefr": "C2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=468697",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1934",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-gamja.epub",
+      "title": "감자",
+      "author": "김동인",
+      "language": "ko",
+      "cefr": "C1",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=250692",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни",
+        "Любовь и драма"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1925",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-samryongi.epub",
+      "title": "벙어리 삼룡이",
+      "author": "나도향",
+      "language": "ko",
+      "cefr": "C1",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=387844",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни",
+        "Любовь и драма"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1925",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-ppong.epub",
+      "title": "뽕",
+      "author": "나도향",
+      "language": "ko",
+      "cefr": "C1",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=310144",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1925",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-geumeumdal.epub",
+      "title": "그믐달",
+      "author": "나도향",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=386836",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1925",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-talchulgi.epub",
+      "title": "탈출기",
+      "author": "최서해",
+      "language": "ko",
+      "cefr": "C1",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=250625",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Рассказы и басни"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다.",
+      "authoring": "1925",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-honggildong.epub",
+      "title": "홍길동전 · 경판 30장본",
+      "author": "허균 (전승)",
+      "language": "ko",
+      "cefr": "C2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=460078",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика и мифология",
+        "Приключения"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다. 옛한글과 원문의 표기를 유지했습니다.",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-heungbujeon.epub",
+      "title": "흥부전 · 경판 25장본",
+      "author": "작자 미상",
+      "language": "ko",
+      "cefr": "C2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=460084",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература",
+        "Фантастика и мифология"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다. 옛한글과 원문의 표기를 유지했습니다.",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-simcheongjeon.epub",
+      "title": "심청전",
+      "author": "작자 미상",
+      "language": "ko",
+      "cefr": "C2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=430439",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература",
+        "Фантастика и мифология"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다. 옛한글과 원문의 표기를 유지했습니다.",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ko/ws-guunmong.epub",
+      "title": "구운몽",
+      "author": "김만중",
+      "language": "ko",
+      "cefr": "C2",
+      "source": "https://ko.wikisource.org/w/index.php?oldid=471473",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика и мифология"
+      ],
+      "changes": "위키문헌 전사를 EPUB으로 편집했습니다. 옛한글과 원문의 표기를 유지했습니다.",
+      "authoring": "1689",
+      "sourceName": "한국어 위키문헌",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-al-adab-al-saghir.epub",
+      "title": "الأدب الصغير",
+      "author": "عبد الله بن المقفع",
+      "language": "ar",
+      "cefr": "C1",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=483378",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-al-bukhala.epub",
+      "title": "البخلاء",
+      "author": "الجاحظ",
+      "language": "ar",
+      "cefr": "C1",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=506357",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира",
+        "Рассказы и басни"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-hayy-ibn-yaqzan.epub",
+      "title": "حي بن يقظان",
+      "author": "ابن طفيل",
+      "language": "ar",
+      "cefr": "C1",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=374590",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе",
+        "Фантастика и мифология"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-kalila-wa-dimna.epub",
+      "title": "كليلة ودمنة",
+      "author": "عبد الله بن المقفع",
+      "language": "ar",
+      "cefr": "C1",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=424810",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература",
+        "Рассказы и басни"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceVolumes": [
+        "https://ar.wikisource.org/w/index.php?oldid=488570",
+        "https://ar.wikisource.org/w/index.php?oldid=245550",
+        "https://ar.wikisource.org/w/index.php?oldid=245551",
+        "https://ar.wikisource.org/w/index.php?oldid=141243",
+        "https://ar.wikisource.org/w/index.php?oldid=272368",
+        "https://ar.wikisource.org/w/index.php?oldid=290965",
+        "https://ar.wikisource.org/w/index.php?oldid=245541",
+        "https://ar.wikisource.org/w/index.php?oldid=285510",
+        "https://ar.wikisource.org/w/index.php?oldid=231360",
+        "https://ar.wikisource.org/w/index.php?oldid=251292",
+        "https://ar.wikisource.org/w/index.php?oldid=231362",
+        "https://ar.wikisource.org/w/index.php?oldid=231363",
+        "https://ar.wikisource.org/w/index.php?oldid=302554",
+        "https://ar.wikisource.org/w/index.php?oldid=231372",
+        "https://ar.wikisource.org/w/index.php?oldid=374244",
+        "https://ar.wikisource.org/w/index.php?oldid=231371",
+        "https://ar.wikisource.org/w/index.php?oldid=381514",
+        "https://ar.wikisource.org/w/index.php?oldid=231368",
+        "https://ar.wikisource.org/w/index.php?oldid=231369"
+      ],
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-al-muallaqat.epub",
+      "title": "المعلقات",
+      "author": "شعراء المعلقات",
+      "language": "ar",
+      "cefr": "C2",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=194334",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceVolumes": [
+        "https://ar.wikisource.org/w/index.php?oldid=615099",
+        "https://ar.wikisource.org/w/index.php?oldid=492673",
+        "https://ar.wikisource.org/w/index.php?oldid=492674",
+        "https://ar.wikisource.org/w/index.php?oldid=532024",
+        "https://ar.wikisource.org/w/index.php?oldid=532026",
+        "https://ar.wikisource.org/w/index.php?oldid=597732",
+        "https://ar.wikisource.org/w/index.php?oldid=532030",
+        "https://ar.wikisource.org/w/index.php?oldid=435302",
+        "https://ar.wikisource.org/w/index.php?oldid=289701",
+        "https://ar.wikisource.org/w/index.php?oldid=613112"
+      ],
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-muqaddimat-ibn-khaldun.epub",
+      "title": "مقدمة ابن خلدون",
+      "author": "ابن خلدون",
+      "language": "ar",
+      "cefr": "C2",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=509071",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "История и биографии",
+        "Философия и эссе"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceVolumes": [
+        "https://ar.wikisource.org/w/index.php?oldid=373637",
+        "https://ar.wikisource.org/w/index.php?oldid=413758",
+        "https://ar.wikisource.org/w/index.php?oldid=610597",
+        "https://ar.wikisource.org/w/index.php?oldid=488011",
+        "https://ar.wikisource.org/w/index.php?oldid=413759",
+        "https://ar.wikisource.org/w/index.php?oldid=480466"
+      ],
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-risalat-al-ghufran.epub",
+      "title": "رسالة الغفران",
+      "author": "أبو العلاء المعري",
+      "language": "ar",
+      "cefr": "C2",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=591960",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика и мифология",
+        "Философия и эссе"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceVolumes": [
+        "https://ar.wikisource.org/w/index.php?oldid=591964",
+        "https://ar.wikisource.org/w/index.php?oldid=591965"
+      ],
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-sindbad.epub",
+      "title": "حكاية السندباد البحري",
+      "author": "تراث حكائي عربي",
+      "language": "ar",
+      "cefr": "C1",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=434789",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения",
+        "Фантастика и мифология"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB.",
+      "sourceVolumes": [
+        "https://ar.wikisource.org/w/index.php?oldid=302476"
+      ],
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ar/ws-maqamat-al-hamadhani.epub",
+      "title": "مختارات من مقامات بديع الزمان الهمذاني",
+      "author": "بديع الزمان الهمذاني",
+      "language": "ar",
+      "cefr": "C2",
+      "source": "https://ar.wikisource.org/w/index.php?oldid=601118",
+      "rights": "Public domain (original text). Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира",
+        "Рассказы и басни"
+      ],
+      "changes": "نُسّق نص ويكي مصدر في صيغة EPUB. مختارات من المقامات المكتملة في المصدر.",
+      "sourceVolumes": [
+        "https://ar.wikisource.org/w/index.php?oldid=602188",
+        "https://ar.wikisource.org/w/index.php?oldid=602190",
+        "https://ar.wikisource.org/w/index.php?oldid=602191",
+        "https://ar.wikisource.org/w/index.php?oldid=601152",
+        "https://ar.wikisource.org/w/index.php?oldid=601164",
+        "https://ar.wikisource.org/w/index.php?oldid=601115",
+        "https://ar.wikisource.org/w/index.php?oldid=601159",
+        "https://ar.wikisource.org/w/index.php?oldid=601112",
+        "https://ar.wikisource.org/w/index.php?oldid=601143",
+        "https://ar.wikisource.org/w/index.php?oldid=601139",
+        "https://ar.wikisource.org/w/index.php?oldid=601140",
+        "https://ar.wikisource.org/w/index.php?oldid=601134",
+        "https://ar.wikisource.org/w/index.php?oldid=601133",
+        "https://ar.wikisource.org/w/index.php?oldid=601170",
+        "https://ar.wikisource.org/w/index.php?oldid=601136",
+        "https://ar.wikisource.org/w/index.php?oldid=601163",
+        "https://ar.wikisource.org/w/index.php?oldid=601151",
+        "https://ar.wikisource.org/w/index.php?oldid=601179",
+        "https://ar.wikisource.org/w/index.php?oldid=601172",
+        "https://ar.wikisource.org/w/index.php?oldid=601161",
+        "https://ar.wikisource.org/w/index.php?oldid=601144",
+        "https://ar.wikisource.org/w/index.php?oldid=601165",
+        "https://ar.wikisource.org/w/index.php?oldid=601167",
+        "https://ar.wikisource.org/w/index.php?oldid=601160",
+        "https://ar.wikisource.org/w/index.php?oldid=601116",
+        "https://ar.wikisource.org/w/index.php?oldid=601146",
+        "https://ar.wikisource.org/w/index.php?oldid=601169",
+        "https://ar.wikisource.org/w/index.php?oldid=601158",
+        "https://ar.wikisource.org/w/index.php?oldid=601145",
+        "https://ar.wikisource.org/w/index.php?oldid=601141",
+        "https://ar.wikisource.org/w/index.php?oldid=601168"
+      ],
+      "sourceName": "ويكي مصدر العربية",
+      "coverSource": "Original typographic cover created for Reader"
     }
   ]
 }
