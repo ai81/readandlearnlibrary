@@ -1,0 +1,1854 @@
+{
+  "books": [
+    {
+      "path": "ar/sbc-0001.epub",
+      "title": "الرَّجُلُ ذُو القَامَةِ الطَّويلَةِ",
+      "author": "Cornelius Gulere",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0001_%D8%A7%D9%84%D8%B1%D9%8E%D9%91%D8%AC%D9%8F%D9%84%D9%8F-%D8%B0%D9%8F%D9%88-%D8%A7%D9%84%D9%82%D9%8E%D8%A7%D9%85%D9%8E%D8%A9%D9%90-%D8%A7%D9%84%D8%B7%D9%8E%D9%91%D9%88%D9%8A%D9%84%D9%8E%D8%A9.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Hanadi Traifeh, Maaouia Haj Mabrouk",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "ar/sbc-0004.epub",
+      "title": "المَاعِزُ وَالكَلْبُ وَالبَقَرَةُ",
+      "author": "Fabian Wakholi",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0004_%D8%A7%D9%84%D9%85%D8%A7%D8%B9%D9%92%D8%B2%D9%8F-%D9%88%D9%8E-%D8%A7%D9%84%D9%83%D9%8E%D9%84%D9%92%D8%A8%D9%8F-%D9%88%D9%8E-%D8%A7%D9%84%D8%A8%D9%8E%D9%82%D9%8E%D8%B1%D8%A9-.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Heba Tesheh, Maaouia Haj Mabrouk",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "ar/sbc-0072.epub",
+      "title": "انتقام طائر دليل المناحل",
+      "author": "Zulu folktale",
+      "language": "ar",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0072_%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%B7%D8%A7%D8%A6%D8%B1-%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AD%D9%84.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Maaouia Haj Mabrouk",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0072/01.jpg"
+    },
+    {
+      "path": "ar/sbc-0087.epub",
+      "title": "أُحِبُّ أَنْ أَقْرَأَ!",
+      "author": "Letta Machoga",
+      "language": "ar",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0087_-%D8%A3%D9%8F%D8%AD%D9%90%D8%A8%D9%8F%D9%91-%D8%A3%D9%8E%D9%86%D9%92-%D8%A3%D9%8E%D9%82%D9%92%D8%B1%D9%8E%D8%A3.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Hanadi Traifeh, Maaouia Haj Mabrouk",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "ar/sbc-0111.epub",
+      "title": "لِمَاذَا لاَ تَمْلِكُ أَفْرَاسُ اَلْنَّهْرِ شَعْراً",
+      "author": "Basilio Gimo, David Ker",
+      "language": "ar",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0111_%D9%84%D9%90%D9%85%D8%A7%D8%B0%D8%A7-%D9%84%D8%A7%D8%AA%D9%8E%D9%85%D9%92%D9%84%D9%90%D9%83%D9%8F-%D8%A3%D9%8E%D9%81%D9%92%D8%B1%D8%A7%D8%B3%D9%8F-%D8%A7%D9%8E%D9%84%D9%92%D9%86%D9%91%D9%8E%D9%87%D9%92%D8%B1%D8%B4%D9%8E%D8%B9%D9%92%D8%B1%D8%A7%D9%8B.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Heba Tesheh, Maaouia Haj Mabrouk",
+      "illustrator": "Carol Liddiment",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0111/01.jpg"
+    },
+    {
+      "path": "ar/sbc-0302.epub",
+      "title": "النَّارُ",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "ar",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ar/0302_%D8%A7%D9%84%D9%86%D9%8E%D9%91%D8%A7%D8%B1.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Hanadi Traifeh, Maaouia Haj Mabrouk",
+      "illustrator": "Rob Owen",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0302/01.jpg"
+    },
+    {
+      "path": "de/pg-17161.epub",
+      "title": "Max und Moritz: Eine Bubengeschichte in sieben Streichen",
+      "author": "Wilhelm Busch",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/17161",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература"
+      ],
+      "year": "1865"
+    },
+    {
+      "path": "de/pg-24571.epub",
+      "title": "Der Struwwelpeter / oder lustige Geschichten und drollige Bilder",
+      "author": "Heinrich Hoffmann",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/24571",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература"
+      ],
+      "year": "1845"
+    },
+    {
+      "path": "de/pg-31204.epub",
+      "title": "Peterchens Mondfahrt: Ein Märchenspiel",
+      "author": "Gerdt von Bassewitz",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/31204",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература"
+      ],
+      "year": "1912"
+    },
+    {
+      "path": "de/pg-7500.epub",
+      "title": "Heidis Lehr- und Wanderjahre",
+      "author": "Johanna Spyri",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/7500",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература"
+      ],
+      "year": "1880"
+    },
+    {
+      "path": "de/pg-7512.epub",
+      "title": "Heidi kann brauchen, was es gelernt hat",
+      "author": "Johanna Spyri",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/7512",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература"
+      ],
+      "year": "1881"
+    },
+    {
+      "path": "de/sbc-0001.epub",
+      "title": "Ein sehr großer Mann",
+      "author": "Cornelius Gulere",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0001_ein-sehr-gro%C3%9Fer-mann.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Lisa Birkner",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "de/sbc-0004.epub",
+      "title": "Ziege, Hund und Kuh",
+      "author": "Fabian Wakholi",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0004_ziege-hund-und-kuh.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Anna Westpfahl",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "de/sbc-0008.epub",
+      "title": "Was tust du?",
+      "author": "Nina Orange",
+      "language": "de",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0008_was-tust-du.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Espen Stranger-Johannessen",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "de/sbc-0095.epub",
+      "title": "Zama ist toll!",
+      "author": "Michael Oguttu",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0095_zama-ist-toll.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Lisa Birkner",
+      "illustrator": "Vusi Malindi",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0095/01.jpg"
+    },
+    {
+      "path": "de/sbc-0302.epub",
+      "title": "Feuer",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "de",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0302_feuer.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Anna Westpfahl",
+      "illustrator": "Rob Owen",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0302/01.jpg"
+    },
+    {
+      "path": "de/sbc-0315.epub",
+      "title": "Sakimas Lied",
+      "author": "Ursula Nafula",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0315_sakimas-lied.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Anna Westpfahl",
+      "illustrator": "Peris Wachuka",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0315/01.jpg"
+    },
+    {
+      "path": "en/pg-11757.epub",
+      "title": "The Velveteen Rabbit",
+      "author": "Margery Williams Bianco",
+      "language": "en",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/11757",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1922"
+    },
+    {
+      "path": "en/pg-14407.epub",
+      "title": "The Tale of Benjamin Bunny",
+      "author": "Beatrix Potter",
+      "language": "en",
+      "cefr": "A1-A2",
+      "source": "https://www.gutenberg.org/ebooks/14407",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1904"
+    },
+    {
+      "path": "en/pg-146.epub",
+      "title": "A Little Princess / Being the whole story of Sara Crewe now told for the first time",
+      "author": "Frances Hodgson Burnett",
+      "language": "en",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/146",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1905"
+    },
+    {
+      "path": "en/pg-14838.epub",
+      "title": "The Tale of Peter Rabbit",
+      "author": "Beatrix Potter",
+      "language": "en",
+      "cefr": "A1-A2",
+      "source": "https://www.gutenberg.org/ebooks/14838",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1902"
+    },
+    {
+      "path": "en/pg-1874.epub",
+      "title": "The Railway Children",
+      "author": "E. Nesbit",
+      "language": "en",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/1874",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1906"
+    },
+    {
+      "path": "en/pg-2781.epub",
+      "title": "Just so stories",
+      "author": "Rudyard Kipling",
+      "language": "en",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/2781",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1902"
+    },
+    {
+      "path": "en/pg-289.epub",
+      "title": "The Wind in the Willows",
+      "author": "Kenneth Grahame",
+      "language": "en",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/289",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература",
+        "Приключения"
+      ],
+      "year": "1908"
+    },
+    {
+      "path": "en/pg-3536.epub",
+      "title": "The Enchanted Castle",
+      "author": "E. Nesbit",
+      "language": "en",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/3536",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература",
+        "Приключения"
+      ],
+      "year": "1907"
+    },
+    {
+      "path": "en/pg-778.epub",
+      "title": "Five Children and It",
+      "author": "E. Nesbit",
+      "language": "en",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/778",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1902"
+    },
+    {
+      "path": "en/sbc-0001.epub",
+      "title": "A very tall man",
+      "author": "Cornelius Gulere",
+      "language": "en",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/en/0001_a-very-tall-man.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "en/sbc-0004.epub",
+      "title": "Goat, Dog, and Cow",
+      "author": "Fabian Wakholi",
+      "language": "en",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/en/0004_goat-dog-and-cow.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "en/sbc-0008.epub",
+      "title": "What are you doing?",
+      "author": "Nina Orange",
+      "language": "en",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/en/0008_what-are-you-doing.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "en/sbc-0087.epub",
+      "title": "I like to read!",
+      "author": "Letta Machoga",
+      "language": "en",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/en/0087_i-like-to-read.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "en/sbc-0302.epub",
+      "title": "Fire",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "en",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/en/0302_fire.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "illustrator": "Rob Owen",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0302/01.jpg"
+    },
+    {
+      "path": "es/pg-17223.epub",
+      "title": "Pepita Jiménez",
+      "author": "Juan Valera",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/17223",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы"
+      ],
+      "year": "1874"
+    },
+    {
+      "path": "es/pg-17340.epub",
+      "title": "Marianela",
+      "author": "Benito Pérez Galdós",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/17340",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы"
+      ],
+      "year": "1878"
+    },
+    {
+      "path": "es/pg-320.epub",
+      "title": "Vida De Lazarillo De Tormes Y De Sus Fortunas Y Adversidades",
+      "author": "Anonymous",
+      "language": "es",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/320",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы",
+        "Приключения"
+      ],
+      "year": "1554"
+    },
+    {
+      "path": "es/pg-50027.epub",
+      "title": "El sí de las niñas",
+      "author": "Leandro Fernández de Moratín",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/50027",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика испанской литературы"
+      ],
+      "year": "1806"
+    },
+    {
+      "path": "es/sbc-0008.epub",
+      "title": "¿Qué estás haciendo?",
+      "author": "Nina Orange",
+      "language": "es",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0008_qu%C3%A9-est%C3%A1s-haciendo.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "dohliam",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "es/sbc-0066.epub",
+      "title": "Nozibele y sus tres cabellos",
+      "author": "Tessa Welch",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0066_nozibele-y-sus-tres-cabellos.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Karina Vásquez",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0066/01.jpg"
+    },
+    {
+      "path": "es/sbc-0072.epub",
+      "title": "La venganza del Pájaro Miel",
+      "author": "Zulu folktale",
+      "language": "es",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0072_la-venganza-del-p%C3%A1jaro-miel.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Karina Vásquez",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0072/01.jpg"
+    },
+    {
+      "path": "es/sbc-0087.epub",
+      "title": "¡Me gusta leer!",
+      "author": "Letta Machoga",
+      "language": "es",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0087_me-gusta-leer.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Espen Stranger-Johannessen",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "es/sbc-0089.epub",
+      "title": "Khalai le habla a las plantas",
+      "author": "Ursula Nafula",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0089_khalai-le-habla-a-las-plantas.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Karina Vásquez",
+      "illustrator": "Jesse Pietersen",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0089/01.jpg"
+    },
+    {
+      "path": "es/sbc-0111.epub",
+      "title": "¿Por qué los hipopótamos no tienen pelo?",
+      "author": "Basilio Gimo, David Ker",
+      "language": "es",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/es/0111_por-qu%C3%A9-los-hipop%C3%B3tamos-no-tienen-pelo.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Karina Vásquez",
+      "illustrator": "Carol Liddiment",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0111/01.jpg"
+    },
+    {
+      "path": "fr/pg-10687.epub",
+      "title": "Tartarin de Tarascon",
+      "author": "Alphonse Daudet",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/10687",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы"
+      ],
+      "year": "1872"
+    },
+    {
+      "path": "fr/pg-11770.epub",
+      "title": "Lettres de mon moulin",
+      "author": "Alphonse Daudet",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/11770",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы"
+      ],
+      "year": "1869"
+    },
+    {
+      "path": "fr/pg-12338.epub",
+      "title": "Contes d'une grand-mère",
+      "author": "George Sand",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/12338",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Сказки и детская литература"
+      ],
+      "year": "1873"
+    },
+    {
+      "path": "fr/pg-34204.epub",
+      "title": "La petite Fadette",
+      "author": "George Sand",
+      "language": "fr",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/34204",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы"
+      ],
+      "year": "1849"
+    },
+    {
+      "path": "fr/sbc-0001.epub",
+      "title": "Un homme très grand",
+      "author": "Cornelius Gulere",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0001_un-homme-tr%C3%A8s-grand.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Isabelle Duston, Véronique Biddau",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0006.epub",
+      "title": "Anansi et la sagesse",
+      "author": "Ghanaian folktale",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0006_anansi-et-la-sagesse.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Alexandra Danahy",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0006/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0008.epub",
+      "title": "Qu'est-ce que tu fais ?",
+      "author": "Nina Orange",
+      "language": "fr",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0008_quest-ce-que-tu-fais.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Hélène",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0066.epub",
+      "title": "Nozibele et les trois cheveux",
+      "author": "Tessa Welch",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0066_nozibele-et-les-trois-cheveux.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Alexandra Danahy",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0066/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0072.epub",
+      "title": "La revanche de l'indicateur",
+      "author": "Zulu folktale",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0072_la-revanche-de-lindicateur.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Alexandra Danahy",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0072/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0087.epub",
+      "title": "J'aime lire",
+      "author": "Letta Machoga",
+      "language": "fr",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0087_jaime-lire.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Lina Scarpellini, Translators without Borders",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "hi/pratham-0001.epub",
+      "title": "वह हँस दिया",
+      "author": "Sanjiv Jaiswal 'Sanjay'",
+      "language": "hi",
+      "cefr": "A1-A2",
+      "source": "https://storyweaver.org.in/stories/1-veh-hans-diyaa",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "hi/pratham-0002.epub",
+      "title": "मोटा राजा दुबला कुत्ता",
+      "author": "Parismita",
+      "language": "hi",
+      "cefr": "A0",
+      "source": "https://storyweaver.org.in/stories/4300-bhaago-mote-raja-ke-saath-duble-kutte-ke-peeche",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Manisha Chaudhry",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "hi/pratham-0003.epub",
+      "title": "हवा",
+      "author": "Madhuri Pai",
+      "language": "hi",
+      "cefr": "A1-A2",
+      "source": "https://storyweaver.org.in/stories/211-hawa",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Meenakshi Mukherjee",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "hi/pratham-0008.epub",
+      "title": "“मेरी मछली!” “नहीं, मेरी मछली!”",
+      "author": "Suraj J Menon",
+      "language": "hi",
+      "cefr": "A1-A2",
+      "source": "https://storyweaver.org.in/stories/50-meri-machli-nahin-meri-machli",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Abha Dhaundiyal",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "hi/pratham-0009.epub",
+      "title": "सुशीला के कोलम",
+      "author": "Sridala Swami",
+      "language": "hi",
+      "cefr": "A1-A2",
+      "source": "https://storyweaver.org.in/stories/55-susheela-ke-kolam",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Vartul Adishesh Dhaundiyal",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "hi/pratham-0014.epub",
+      "title": "मुझे वो वाला चाहिये!",
+      "author": "Mala Kumar",
+      "language": "hi",
+      "cefr": "B1-B2",
+      "source": "https://storyweaver.org.in/stories/83-mujhe-wo-wala-chahiye",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Rama Sharma",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "hi/pratham-0015.epub",
+      "title": "गरमागरम चाय चाहिये!",
+      "author": "Mala Kumar, Manisha Chaudhry",
+      "language": "hi",
+      "cefr": "B1-B2",
+      "source": "https://storyweaver.org.in/stories/222-garmagaram-chai-chahiye",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Rajesh Khar",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "hi/pratham-0016.epub",
+      "title": "चाँदनी में गरम खीर",
+      "author": "Mala Kumar, Manisha Chaudhry",
+      "language": "hi",
+      "cefr": "B1-B2",
+      "source": "https://storyweaver.org.in/stories/478-chaandni-mein-garam-kheer",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Rajesh Khar",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "it/pg-45334.epub",
+      "title": "I promessi sposi. / Opere di Alessando Manzoni, vol. 1",
+      "author": "Alessandro Manzoni",
+      "language": "it",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/45334",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы"
+      ],
+      "year": "1842"
+    },
+    {
+      "path": "it/pg-52484.epub",
+      "title": "Le avventure di Pinocchio: Storia di un burattino",
+      "author": "Carlo Collodi",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/52484",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Сказки и детская литература"
+      ],
+      "year": "1883"
+    },
+    {
+      "path": "it/sbc-0001.epub",
+      "title": "Un uomo molto alto",
+      "author": "Cornelius Gulere",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0001_un-uomo-molto-alto.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Laura Pighini",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "it/sbc-0004.epub",
+      "title": "Capra, Cane e Mucca",
+      "author": "Fabian Wakholi",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0004_capra-cane-e-mucca.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Laura Pighini",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "it/sbc-0008.epub",
+      "title": "Che cosa stai facendo?",
+      "author": "Nina Orange",
+      "language": "it",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0008_che-cosa-stai-facendo-.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Laura Pighini",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "it/sbc-0087.epub",
+      "title": "Mi piace leggere!",
+      "author": "Letta Machoga",
+      "language": "it",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0087_mi-piace-leggere.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Laura Pighini",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "it/sbc-0158.epub",
+      "title": "Gallina e Aquila",
+      "author": "Ann Nduku",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0158_gallina-e-aquila.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Laura Pighini",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0158/01.jpg"
+    },
+    {
+      "path": "ja/pg-1982.epub",
+      "title": "羅生門",
+      "author": "Ryūnosuke Akutagawa",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/1982",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1915"
+    },
+    {
+      "path": "ja/pg-35327.epub",
+      "title": "あめりか物語",
+      "author": "Kafu Nagai",
+      "language": "ja",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/35327",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1908"
+    },
+    {
+      "path": "ja/sbc-0001.epub",
+      "title": "とても背の高い男がいた",
+      "author": "Cornelius Gulere",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0001_%E3%81%A8%E3%81%A6%E3%82%82%E8%83%8C%E3%81%AE%E9%AB%98%E3%81%84%E7%94%B7%E3%81%8C%E3%81%84%E3%81%9F.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Tomoyo Okuda",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0004.epub",
+      "title": "ヤギと犬と牛",
+      "author": "Fabian Wakholi",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0004_%E3%83%A4%E3%82%AE%E3%81%A8%E7%8A%AC%E3%81%A8%E7%89%9B.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Eriko",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0008.epub",
+      "title": "なにしてるの？",
+      "author": "Nina Orange",
+      "language": "ja",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0008_%E3%81%AA%E3%81%AB%E3%81%97%E3%81%A6%E3%82%8B%E3%81%AE.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "dohliam",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0066.epub",
+      "title": "ノジベレと三本の髪の毛",
+      "author": "Tessa Welch",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0066_%E3%83%8E%E3%82%B8%E3%83%99%E3%83%AC%E3%81%A8%E4%B8%89%E6%9C%AC%E3%81%AE%E9%AB%AA%E3%81%AE%E6%AF%9B.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Masato Tanaka",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0066/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0087.epub",
+      "title": "本を読むのが好き！",
+      "author": "Letta Machoga",
+      "language": "ja",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0087_%E6%9C%AC%E3%82%92%E8%AA%AD%E3%82%80%E3%81%AE%E3%81%8C%E5%A5%BD%E3%81%8D.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Tetsuya Okabe",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "ko/sbc-0001.epub",
+      "title": "아주 키가 큰 아저씨",
+      "author": "Cornelius Gulere",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0001_%EC%95%84%EC%A3%BC-%ED%82%A4%EA%B0%80-%ED%81%B0-%EC%95%84%EC%A0%80%EC%94%A8.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Michelle Kim",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "ko/sbc-0004.epub",
+      "title": "염소, 개 그리고 소",
+      "author": "Fabian Wakholi",
+      "language": "ko",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0004_%EC%97%BC%EC%86%8C-%EA%B0%9C-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%86%8C.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Michelle Kim",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "ko/sbc-0008.epub",
+      "title": "뭐 하고 있니?",
+      "author": "Nina Orange",
+      "language": "ko",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0008_%EB%AD%90-%ED%95%98%EA%B3%A0-%EC%9E%88%EB%8B%88.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Jong Yong Park",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "ko/sbc-0066.epub",
+      "title": "노자벨레와 세 머리카락",
+      "author": "Tessa Welch",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0066_%EB%85%B8%EC%9E%90%EB%B2%A8%EB%A0%88%EC%99%80-%EC%84%B8-%EB%A8%B8%EB%A6%AC%EC%B9%B4%EB%9D%BD.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Jong Yong Park",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0066/01.jpg"
+    },
+    {
+      "path": "ko/sbc-0072.epub",
+      "title": "꿀잡이새의 복수",
+      "author": "Zulu folktale",
+      "language": "ko",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0072_%EA%BF%80%EC%9E%A1%EC%9D%B4%EC%83%88%EC%9D%98-%EB%B3%B5%EC%88%98.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Michelle Kim",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0072/01.jpg"
+    },
+    {
+      "path": "ko/sbc-0302.epub",
+      "title": "불",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "ko",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ko/0302_%EB%B6%88.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Michelle Kim",
+      "illustrator": "Rob Owen",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0302/01.jpg"
+    },
+    {
+      "path": "pl/pg-27081.epub",
+      "title": "Sonety Adama Mickiewicza",
+      "author": "Adam Mickiewicz",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/27081",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1826"
+    },
+    {
+      "path": "pl/pg-27208.epub",
+      "title": "Threny",
+      "author": "Jan Kochanowski",
+      "language": "pl",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/27208",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1580"
+    },
+    {
+      "path": "pl/pg-28044.epub",
+      "title": "Kopciuszek: Baśń fantastyczna",
+      "author": "Jacob Grimm, Wilhelm Grimm",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/28044",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "pl/pg-28049.epub",
+      "title": "Balady i romanse",
+      "author": "Adam Mickiewicz",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/28049",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1822"
+    },
+    {
+      "path": "pl/sbc-0001.epub",
+      "title": "Bardzo wysoki człowiek",
+      "author": "Cornelius Gulere",
+      "language": "pl",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0001_bardzo-wysoki-cz%C5%82owiek.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0008.epub",
+      "title": "Co robisz?",
+      "author": "Nina Orange",
+      "language": "pl",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0008_co-robisz.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0087.epub",
+      "title": "Lubię czytać!",
+      "author": "Letta Machoga",
+      "language": "pl",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0087_lubi%C4%99-czyta%C4%87.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "pt/pg-29120.epub",
+      "title": "A Morgadinha dos Cannaviaes / (Chronica da aldeia)",
+      "author": "Júlio Dinis",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/29120",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1868"
+    },
+    {
+      "path": "pt/pg-54829.epub",
+      "title": "Memorias Posthumas de Braz Cubas",
+      "author": "Machado de Assis",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/54829",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1881"
+    },
+    {
+      "path": "pt/sbc-0004.epub",
+      "title": "A Cabra, o Cachorro e a Vaca",
+      "author": "Fabian Wakholi",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0004_a-cabra-o-cachorro-e-a-vaca.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Translators without Borders, Debora Santos, Priscilla Freitas de Oliveira",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0008.epub",
+      "title": "O que é que você está fazendo?",
+      "author": "Nina Orange",
+      "language": "pt",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0008_o-que-e%CC%81-que-voc%C3%AA-esta%CC%81-fazendo.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Translators without Borders, Rossana Lima, Priscilla Freitas de Oliveira",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0072.epub",
+      "title": "A vingança do pássaro-de-mel",
+      "author": "Zulu folktale",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0072_a-vingan%C3%A7a-do-p%C3%A1ssaro-de-mel.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Priscilla Freitas de Oliveira",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0072/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0089.epub",
+      "title": "Khalai fala com as plantas",
+      "author": "Ursula Nafula",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0089_khalai-fala-com-as-plantas.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Priscilla Freitas de Oliveira",
+      "illustrator": "Jesse Pietersen",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0089/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0302.epub",
+      "title": "Fogo",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "pt",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0302_fogo.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Priscilla Freitas de Oliveira",
+      "illustrator": "Rob Owen",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0302/01.jpg"
+    },
+    {
+      "path": "ru/sbc-0008.epub",
+      "title": "Что ты делаешь?",
+      "author": "Nina Orange",
+      "language": "ru",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0008_%D1%87%D1%82%D0%BE-%D1%82%D1%8B-%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%88%D1%8C.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Ania Voznaia",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "ru/sbc-0066.epub",
+      "title": "Нозибеле и три волосина",
+      "author": "Tessa Welch",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0066_%D0%BD%D0%BE%D0%B7%D0%B8%D0%B1%D0%B5%D0%BB%D0%B5-%D0%B8-%D1%82%D1%80%D0%B8-%D0%B2%D0%BE%D0%BB%D0%BE%D1%81%D0%B8%D0%BD%D0%B0.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Ania Voznaia",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0066/01.jpg"
+    },
+    {
+      "path": "ru/sbc-0087.epub",
+      "title": "Я люблю читать!",
+      "author": "Letta Machoga",
+      "language": "ru",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0087_%D1%8F-%D0%BB%D1%8E%D0%B1%D0%BB%D1%8E-%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Ania Voznaia",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "ru/sbc-0296.epub",
+      "title": "Продавец бананов Том",
+      "author": "Humphreys Odunga",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0296_%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%B1%D0%B0%D0%BD%D0%B0%D0%BD%D0%BE%D0%B2-%D1%82%D0%BE%D0%BC.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Eve Mekhlis-Voyna",
+      "illustrator": "Zablon Alex Nguku",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0296/01.jpg"
+    },
+    {
+      "path": "ru/ws-kashtanka.epub",
+      "title": "Каштанка",
+      "author": "Антон Павлович Чехов",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=Каштанка_(Чехов)&oldid=5628147",
+      "rights": "Public domain (original text); Wikisource transcription, CC BY-SA 4.0",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1887"
+    },
+    {
+      "path": "ru/ws-lev-i-sobachka.epub",
+      "title": "Лев и собачка",
+      "author": "Лев Николаевич Толстой",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://ru.wikisource.org/w/index.php?title=Лев_и_собачка_(Толстой)&oldid=5641650",
+      "rights": "Public domain (original text); Wikisource transcription, CC BY-SA 4.0",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "ru/ws-mumu.epub",
+      "title": "Муму",
+      "author": "Иван Сергеевич Тургенев",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=Муму_(Тургенев)&oldid=5619020",
+      "rights": "Public domain (original text); Wikisource transcription, CC BY-SA 4.0",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1854"
+    },
+    {
+      "path": "tr/sbc-0001.epub",
+      "title": "Çok uzun bir adam",
+      "author": "Cornelius Gulere",
+      "language": "tr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/tr/0001_%C3%A7ok-uzun-bir-adam.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Nahide Büşra Ertekin",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "tr/sbc-0004.epub",
+      "title": "Keçi, Köpek ve İnek",
+      "author": "Fabian Wakholi",
+      "language": "tr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/tr/0004_ke%C3%A7i-k%C3%B6pek-ve-i%CC%87nek.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Nahide Büşra Ertekin",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "tr/sbc-0008.epub",
+      "title": "Ne yapıyorsun?",
+      "author": "Nina Orange",
+      "language": "tr",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/tr/0008_ne-yap%C4%B1yorsun.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Nahide Büşra Ertekin",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "tr/sbc-0066.epub",
+      "title": "Nozibele ve üç saç teli",
+      "author": "Tessa Welch",
+      "language": "tr",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/tr/0066_nozibele-ve-%C3%BC%C3%A7-sa%C3%A7-teli.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Leyla Tekül",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0066/01.jpg"
+    },
+    {
+      "path": "tr/sbc-0087.epub",
+      "title": "Okumayı seviyorum!",
+      "author": "Letta Machoga",
+      "language": "tr",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/tr/0087_okumay%C4%B1-seviyorum.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Nahide Büşra Ertekin",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "tr/ws-kasagi.epub",
+      "title": "Kaşağı",
+      "author": "Ömer Seyfettin",
+      "language": "tr",
+      "cefr": "B1-B2",
+      "source": "https://tr.wikisource.org/w/index.php?title=Kaşağı&oldid=172873",
+      "rights": "Public domain (original text); Wikisource transcription, CC BY-SA 4.0",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ]
+    },
+    {
+      "path": "tr/ws-pembe-incili-kaftan.epub",
+      "title": "Pembe İncili Kaftan",
+      "author": "Ömer Seyfettin",
+      "language": "tr",
+      "cefr": "C1",
+      "source": "https://tr.wikisource.org/w/index.php?title=Pembe_İncili_Kaftan&oldid=173155",
+      "rights": "Public domain (original text); Wikisource transcription, CC BY-SA 4.0",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1917"
+    },
+    {
+      "path": "uk/sbc-0004.epub",
+      "title": "Коза, Собака та Корова",
+      "author": "Fabian Wakholi",
+      "language": "uk",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/uk/0004_%D0%BA%D0%BE%D0%B7%D0%B0-%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0-%D1%82%D0%B0-%D0%BA%D0%BE%D1%80%D0%BE%D0%B2%D0%B0.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Nataliya Tyshchuk",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "uk/sbc-0008.epub",
+      "title": "Що ти робиш?",
+      "author": "Nina Orange",
+      "language": "uk",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/uk/0008_%D1%89%D0%BE-%D1%82%D0%B8-%D1%80%D0%BE%D0%B1%D0%B8%D1%88.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Khrystyna Marenych",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "uk/ws-farbovanyi-lys.epub",
+      "title": "Фарбований Лис",
+      "author": "Іван Франко",
+      "language": "uk",
+      "cefr": "B1-B2",
+      "source": "https://uk.wikisource.org/w/index.php?title=Твори_(Франко,_1956–1962)/7/Фарбований_Лис&oldid=748096",
+      "rights": "Public domain (original text); Wikisource transcription, CC BY-SA 4.0",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "uk/ws-lisova-pisnia.epub",
+      "title": "Лісова пісня",
+      "author": "Леся Українка",
+      "language": "uk",
+      "cefr": "C1",
+      "source": "https://uk.wikisource.org/w/index.php?title=Лісова_пісня&oldid=86220",
+      "rights": "Public domain (original text); Wikisource transcription, CC BY-SA 4.0",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1912"
+    },
+    {
+      "path": "zh-CN/sbc-0001.epub",
+      "title": "一个很高的人",
+      "author": "Cornelius Gulere",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0001_%E4%B8%80%E4%B8%AA%E5%BE%88%E9%AB%98%E7%9A%84%E4%BA%BA.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "dohliam",
+      "illustrator": "Catherine Groenewald",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0001/01.jpg"
+    },
+    {
+      "path": "zh-CN/sbc-0004.epub",
+      "title": "山羊、野狗、和水牛",
+      "author": "Fabian Wakholi",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0004_%E5%B1%B1%E7%BE%8A%E3%80%81%E9%87%8E%E7%8B%97%E3%80%81%E5%92%8C%E6%B0%B4%E7%89%9B.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "dohliam",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0004/01.jpg"
+    },
+    {
+      "path": "zh-CN/sbc-0008.epub",
+      "title": "你在做什么？",
+      "author": "Nina Orange",
+      "language": "zh-CN",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0008_%E4%BD%A0%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "dohliam",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0008/01.jpg"
+    },
+    {
+      "path": "zh-CN/sbc-0066.epub",
+      "title": "诺孜贝儿和三根头发",
+      "author": "Tessa Welch",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0066_%E8%AF%BA%E5%AD%9C%E8%B4%9D%E5%84%BF%E5%92%8C%E4%B8%89%E6%A0%B9%E5%A4%B4%E5%8F%91.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Vicky Liu",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0066/01.jpg"
+    },
+    {
+      "path": "zh-CN/sbc-0072.epub",
+      "title": "指蜜鸟的复仇",
+      "author": "Zulu folktale",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0072_%E6%8C%87%E8%9C%9C%E9%B8%9F%E7%9A%84%E5%A4%8D%E4%BB%87.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "Vicky Liu",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0072/01.jpg"
+    },
+    {
+      "path": "zh-CN/sbc-0087.epub",
+      "title": "我喜欢看书",
+      "author": "Letta Machoga",
+      "language": "zh-CN",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0087_%E6%88%91%E5%96%9C%E6%AC%A2%E7%9C%8B%E4%B9%A6.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "translator": "dohliam",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0087/01.jpg"
+    },
+    {
+      "path": "zh-CN/sbc-0262.epub",
+      "title": "玛格威",
+      "author": "Lesley Koyi",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0262_%E7%8E%9B%E6%A0%BC%E5%A8%81.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "translator": "Vicky Liu",
+      "illustrator": "Wiehan de Jager",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/master/0262/01.jpg"
+    },
+    {
+      "path": "zh-TW/pg-23962.epub",
+      "title": "西遊記",
+      "author": "Cheng'en Wu",
+      "language": "zh-TW",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/23962",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения"
+      ],
+      "year": "1592"
+    },
+    {
+      "path": "zh-TW/pg-24032.epub",
+      "title": "儒林外史",
+      "author": "Jingzi Wu",
+      "language": "zh-TW",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/24032",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1750"
+    },
+    {
+      "path": "zh-TW/pg-24264.epub",
+      "title": "紅樓夢",
+      "author": "Xueqin Cao",
+      "language": "zh-TW",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/24264",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1791"
+    }
+  ]
+}
