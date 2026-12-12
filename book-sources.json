@@ -8150,6 +8150,3591 @@
       "translator": "Karina Vásquez",
       "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg",
       "illustrator": "Melany Pietersen"
+    },
+    {
+      "path": "de/sbc-0327.epub",
+      "title": "Tiere zählen",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "de",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0327_tiere-z%C3%A4hlen.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Anna Westpfahl",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg"
+    },
+    {
+      "path": "de/sbc-0087.epub",
+      "title": "Ich lese gerne!",
+      "author": "Letta Machoga",
+      "language": "de",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0087_ich-lese-gerne.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Lisa Birkner",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0087/01.jpg"
+    },
+    {
+      "path": "de/sbc-0156.epub",
+      "title": "Das hungrige Krokodil",
+      "author": "Christian G.",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0156_das-hungrige-krokodil.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Lisa Birkner",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg"
+    },
+    {
+      "path": "de/sbc-0296.epub",
+      "title": "Tom der Bananenverkäufer",
+      "author": "Humphreys Odunga",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0296_tom-der-bananenverk%C3%A4ufer.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Anna Westpfahl",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg"
+    },
+    {
+      "path": "de/sbc-0210.epub",
+      "title": "Tingi und die Kühe",
+      "author": "Ingrid Schechter",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0210_tingi-und-die-k%C3%BChe.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Anna Westpfahl",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg"
+    },
+    {
+      "path": "de/sbc-0342.epub",
+      "title": "Strafe",
+      "author": "Adelheid Marie Bwire",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0342_strafe.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Anna Westpfahl",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg"
+    },
+    {
+      "path": "de/sbc-0089.epub",
+      "title": "Khalai spricht mit Pflanzen",
+      "author": "Ursula Nafula",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0089_khalai-spricht-mit-pflanzen.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Anna Westpfahl",
+      "illustrator": "Jesse Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0089/01.jpg"
+    },
+    {
+      "path": "de/sbc-0111.epub",
+      "title": "Warum Flußpferde keine Haare haben",
+      "author": "Basilio Gimo, David Ker",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/de/0111_warum-flu%C3%9Fpferde-keine-haare-haben.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Anna Westpfahl",
+      "illustrator": "Carol Liddiment",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0111/01.jpg"
+    },
+    {
+      "path": "de/pg-57465.epub",
+      "title": "König Löwes Hochzeitsschmaus",
+      "author": "Sibylle Olfers",
+      "language": "de",
+      "cefr": "A1-A2",
+      "source": "https://www.gutenberg.org/ebooks/57465",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/57465"
+    },
+    {
+      "path": "de/pg-35794.epub",
+      "title": "Märchen und Erzählungen für Anfänger. Erster Teil",
+      "author": "H. A. Guerber",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/35794",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/35794"
+    },
+    {
+      "path": "de/pg-6638.epub",
+      "title": "Märchen-Almanach auf das Jahr 1826",
+      "author": "Wilhelm Hauff",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/6638",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/6638"
+    },
+    {
+      "path": "de/pg-6651.epub",
+      "title": "Immensee",
+      "author": "Theodor Storm",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/6651",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/6651"
+    },
+    {
+      "path": "de/pg-7810.epub",
+      "title": "Schatzkästlein des rheinischen Hausfreundes",
+      "author": "Johann Peter Hebel",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/7810",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/7810"
+    },
+    {
+      "path": "de/pg-22367.epub",
+      "title": "Die Verwandlung",
+      "author": "Franz Kafka",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/22367",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Фантастика"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/22367"
+    },
+    {
+      "path": "de/pg-24249.epub",
+      "title": "Die Harzreise",
+      "author": "Heinrich Heine",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/24249",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/24249"
+    },
+    {
+      "path": "de/pg-31538.epub",
+      "title": "Peter Schlemihls wundersame Geschichte",
+      "author": "Adelbert von Chamisso",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/31538",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Фантастика"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/31538"
+    },
+    {
+      "path": "de/pg-35312.epub",
+      "title": "Aus dem Leben eines Taugenichts",
+      "author": "Joseph von Eichendorff",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/35312",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/35312"
+    },
+    {
+      "path": "de/pg-45798.epub",
+      "title": "Die Judenbuche",
+      "author": "Annette von Droste-Hülshoff",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/45798",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Приключения и детективы"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/45798"
+    },
+    {
+      "path": "de/pg-5322.epub",
+      "title": "Woyzeck",
+      "author": "Georg Büchner",
+      "language": "de",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/5322",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Поэзия и драматургия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/5322"
+    },
+    {
+      "path": "de/pg-5323.epub",
+      "title": "Effi Briest",
+      "author": "Theodor Fontane",
+      "language": "de",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/5323",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/5323"
+    },
+    {
+      "path": "de/pg-6647.epub",
+      "title": "Der Zerbrochene Krug",
+      "author": "Heinrich von Kleist",
+      "language": "de",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/6647",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/6647"
+    },
+    {
+      "path": "de/pg-29376.epub",
+      "title": "Bahnwärter Thiel",
+      "author": "Gerhart Hauptmann",
+      "language": "de",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/29376",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/29376"
+    },
+    {
+      "path": "de/pg-52218.epub",
+      "title": "Vor Sonnenaufgang: Soziales Drama",
+      "author": "Gerhart Hauptmann",
+      "language": "de",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/52218",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Поэзия и драматургия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/52218"
+    },
+    {
+      "path": "de/pg-74008.epub",
+      "title": "Der Schimmelreiter",
+      "author": "Theodor Storm",
+      "language": "de",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/74008",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Ужасы и мистика"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/74008"
+    },
+    {
+      "path": "de/pg-51476.epub",
+      "title": "Der Golem",
+      "author": "Gustav Meyrink",
+      "language": "de",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/51476",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Ужасы и мистика"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/51476"
+    },
+    {
+      "path": "de/pg-70692.epub",
+      "title": "Naturstudien im Hause",
+      "author": "Karl Kraepelin",
+      "language": "de",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/70692",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Научно-популярная литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/70692"
+    },
+    {
+      "path": "de/pg-9186.epub",
+      "title": "Nathan der Weise: Ein Dramatisches Gedicht, in fünf Aufzügen",
+      "author": "Gotthold Ephraim Lessing",
+      "language": "de",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/9186",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Поэзия и драматургия",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/9186"
+    },
+    {
+      "path": "de/pg-55171.epub",
+      "title": "Der abenteuerliche Simplicissimus",
+      "author": "Hans Jakob Christoph von Grimmelshausen",
+      "language": "de",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/55171",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика немецкой литературы",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/55171"
+    },
+    {
+      "path": "fr/sbc-0302.epub",
+      "title": "Le feu",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "fr",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0302_le-feu.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Alexandra Danahy",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0327.epub",
+      "title": "Compter les animaux",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "fr",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0327_compter-les-animaux.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Alexandra Danahy",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0004.epub",
+      "title": "Chèvre, Chien et Vache",
+      "author": "Fabian Wakholi",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0004_ch%C3%A8vre-chien-et-vache.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Alexandra Danahy",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0004/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0095.epub",
+      "title": "Zama est formidable !",
+      "author": "Michael Oguttu",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0095_zama-est-formidable.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Alexandra Danahy",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0156.epub",
+      "title": "Le crocodile qui avait très faim",
+      "author": "Christian G.",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0156_le-crocodile-qui-avait-tr%C3%A8s-faim.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Marianne Pasty-Abdul Wahid, Translators without Borders",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0296.epub",
+      "title": "Tom le vendeur de bananes",
+      "author": "Humphreys Odunga",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0296_tom-le-vendeur-de-bananes.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Alexandra Danahy",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0210.epub",
+      "title": "Tingi et les vaches",
+      "author": "Ingrid Schechter",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0210_tingi-et-les-vaches.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Olivia Mahe, Translators without Borders",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg"
+    },
+    {
+      "path": "fr/sbc-0342.epub",
+      "title": "Punition",
+      "author": "Adelheid Marie Bwire",
+      "language": "fr",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/fr/0342_punition.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Suzanne Alban, Translators without Borders",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg"
+    },
+    {
+      "path": "fr/pg-17098.epub",
+      "title": "Riquet à la houppe",
+      "author": "Charles Perrault",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/17098",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/17098"
+    },
+    {
+      "path": "fr/pg-15058.epub",
+      "title": "Les Malheurs de Sophie",
+      "author": "Comtesse de Ségur",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/15058",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/15058"
+    },
+    {
+      "path": "fr/pg-4559.epub",
+      "title": "Poil de Carotte",
+      "author": "Jules Renard",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/4559",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/4559"
+    },
+    {
+      "path": "fr/pg-13525.epub",
+      "title": "Maria Chapdelaine",
+      "author": "Louis Hémon",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/13525",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/13525"
+    },
+    {
+      "path": "fr/pg-16240.epub",
+      "title": "La Vénus d'Ille",
+      "author": "Prosper Mérimée",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/16240",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Ужасы и мистика"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/16240"
+    },
+    {
+      "path": "fr/pg-23582.epub",
+      "title": "La Mare au Diable",
+      "author": "George Sand",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/23582",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/23582"
+    },
+    {
+      "path": "fr/pg-32854.epub",
+      "title": "Arsène Lupin, gentleman-cambrioleur",
+      "author": "Maurice Leblanc",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/32854",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Детективы"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/32854"
+    },
+    {
+      "path": "fr/pg-62215.epub",
+      "title": "Le Fantôme de l'Opéra",
+      "author": "Gaston Leroux",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/62215",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Ужасы и мистика",
+        "Детективы"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/62215"
+    },
+    {
+      "path": "fr/pg-6318.epub",
+      "title": "L'Avare",
+      "author": "Molière",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/6318",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/6318"
+    },
+    {
+      "path": "fr/pg-40248.epub",
+      "title": "Voyage autour de ma chambre",
+      "author": "Xavier de Maistre",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/40248",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Мемуары и путешествия",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/40248"
+    },
+    {
+      "path": "fr/pg-14287.epub",
+      "title": "L'île mystérieuse",
+      "author": "Jules Verne",
+      "language": "fr",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/14287",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/14287"
+    },
+    {
+      "path": "fr/pg-1256.epub",
+      "title": "Cyrano de Bergerac",
+      "author": "Edmond Rostand",
+      "language": "fr",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/1256",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Поэзия и драматургия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/1256"
+    },
+    {
+      "path": "fr/pg-5711.epub",
+      "title": "Germinal",
+      "author": "Émile Zola",
+      "language": "fr",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/5711",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/5711"
+    },
+    {
+      "path": "fr/pg-12065.epub",
+      "title": "Trois contes",
+      "author": "Gustave Flaubert",
+      "language": "fr",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/12065",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/12065"
+    },
+    {
+      "path": "fr/pg-13861.epub",
+      "title": "Adolphe",
+      "author": "Benjamin Constant",
+      "language": "fr",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/13861",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/13861"
+    },
+    {
+      "path": "fr/pg-16825.epub",
+      "title": "Souvenirs entomologiques - Livre I / Étude sur l'instinct et les moeurs des insectes",
+      "author": "Jean-Henri Fabre",
+      "language": "fr",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/16825",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Научно-популярная литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/16825"
+    },
+    {
+      "path": "fr/pg-4785.epub",
+      "title": "Pêcheur d'Islande",
+      "author": "Pierre Loti",
+      "language": "fr",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/4785",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/4785"
+    },
+    {
+      "path": "fr/pg-6099.epub",
+      "title": "Les Fleurs du Mal",
+      "author": "Charles Baudelaire",
+      "language": "fr",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/6099",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Поэзия и эпос"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/6099"
+    },
+    {
+      "path": "fr/pg-39976.epub",
+      "title": "Jacques le fataliste et son maître",
+      "author": "Denis Diderot",
+      "language": "fr",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/39976",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Юмор и сатира",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/39976"
+    },
+    {
+      "path": "fr/pg-65434.epub",
+      "title": "Les Rêveries du Promeneur Solitaire / Ouvrage faisant suite aux Confessions",
+      "author": "Jean-Jacques Rousseau",
+      "language": "fr",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/65434",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика французской литературы",
+        "Философия и эссе",
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/65434"
+    },
+    {
+      "path": "it/sbc-0302.epub",
+      "title": "Fuoco",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "it",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0302_fuoco.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg"
+    },
+    {
+      "path": "it/sbc-0327.epub",
+      "title": "Contando gli animali",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "it",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0327_contando-gli-animali.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg"
+    },
+    {
+      "path": "it/sbc-0095.epub",
+      "title": "Zama è grande!",
+      "author": "Michael Oguttu",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0095_zama-%C3%A8-grande.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg"
+    },
+    {
+      "path": "it/sbc-0156.epub",
+      "title": "Il coccodrillo affamato",
+      "author": "Christian G.",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0156_il-coccodrillo-affamato.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg"
+    },
+    {
+      "path": "it/sbc-0296.epub",
+      "title": "Tom il venditore di banane",
+      "author": "Humphreys Odunga",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0296_tom-il-venditore-di-banane.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg"
+    },
+    {
+      "path": "it/sbc-0210.epub",
+      "title": "Tingi e le mucche",
+      "author": "Ingrid Schechter",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0210_tingi-e-le-mucche.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg"
+    },
+    {
+      "path": "it/sbc-0342.epub",
+      "title": "Punizione",
+      "author": "Adelheid Marie Bwire",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0342_punizione.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg"
+    },
+    {
+      "path": "it/sbc-0089.epub",
+      "title": "Khalai parla alle piante",
+      "author": "Ursula Nafula",
+      "language": "it",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/it/0089_khalai-parla-alle-piante.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Laura Pighini",
+      "illustrator": "Jesse Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0089/01.jpg"
+    },
+    {
+      "path": "it/pg-7267.epub",
+      "title": "Cardello",
+      "author": "Luigi Capuana",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/7267",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/7267"
+    },
+    {
+      "path": "it/pg-29874.epub",
+      "title": "Delitto ideale",
+      "author": "Luigi Capuana",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/29874",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Приключения и детективы"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/29874"
+    },
+    {
+      "path": "it/pg-58415.epub",
+      "title": "Una sfida al Polo",
+      "author": "Emilio Salgari",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/58415",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/58415"
+    },
+    {
+      "path": "it/pg-61209.epub",
+      "title": "I Robinson italiani",
+      "author": "Emilio Salgari",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/61209",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/61209"
+    },
+    {
+      "path": "it/pg-56775.epub",
+      "title": "Un cavallo nella luna: Novelle",
+      "author": "Luigi Pirandello",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/56775",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/56775"
+    },
+    {
+      "path": "it/pg-64845.epub",
+      "title": "Lumìe di Sicilia: Commedia in un atto",
+      "author": "Luigi Pirandello",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/64845",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Поэзия и драматургия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/64845"
+    },
+    {
+      "path": "it/pg-46898.epub",
+      "title": "La novellaja fiorentina / Fiabe e novelline stenografate in Firenze dal dettato popolare",
+      "author": "Vittorio Imbriani",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/46898",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/46898"
+    },
+    {
+      "path": "it/pg-58341.epub",
+      "title": "Novelle",
+      "author": "Edmondo De Amicis",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/58341",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/58341"
+    },
+    {
+      "path": "it/pg-62400.epub",
+      "title": "La Carrozza di tutti",
+      "author": "Edmondo De Amicis",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/62400",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/62400"
+    },
+    {
+      "path": "it/pg-61885.epub",
+      "title": "Ricordi d'infanzia e di scuola / seguìti da Bambole e marionette, Gente minima, Piccoli studenti, Adolescenti, Due di spade e due di cuori",
+      "author": "Edmondo De Amicis",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/61885",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/61885"
+    },
+    {
+      "path": "it/pg-64680.epub",
+      "title": "Pensaci, Giacomino!",
+      "author": "Luigi Pirandello",
+      "language": "it",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/64680",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/64680"
+    },
+    {
+      "path": "it/pg-18457.epub",
+      "title": "Sei personaggi in cerca d'autore",
+      "author": "Luigi Pirandello",
+      "language": "it",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/18457",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Поэзия и драматургия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/18457"
+    },
+    {
+      "path": "it/pg-43226.epub",
+      "title": "Dopo il divorzio",
+      "author": "Grazia Deledda",
+      "language": "it",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/43226",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/43226"
+    },
+    {
+      "path": "it/pg-59047.epub",
+      "title": "La scienza in cucina e l'arte di mangiar bene / Manuale pratico per le famiglie",
+      "author": "Pellegrino Artusi",
+      "language": "it",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/59047",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Научно-популярная литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/59047"
+    },
+    {
+      "path": "it/pg-50996.epub",
+      "title": "Verso la cuna del mondo: Lettere dall'India",
+      "author": "Guido Gozzano",
+      "language": "it",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/50996",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/50996"
+    },
+    {
+      "path": "it/pg-37719.epub",
+      "title": "La vita in Palermo cento e più anni fa, Volume 1",
+      "author": "Giuseppe Pitrè",
+      "language": "it",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/37719",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/37719"
+    },
+    {
+      "path": "it/pg-17853.epub",
+      "title": "Ricordi di Parigi",
+      "author": "Edmondo De Amicis",
+      "language": "it",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/17853",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/17853"
+    },
+    {
+      "path": "it/pg-55236.epub",
+      "title": "I Canti",
+      "author": "Giacomo Leopardi",
+      "language": "it",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/55236",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Поэзия и эпос"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/55236"
+    },
+    {
+      "path": "it/pg-71218.epub",
+      "title": "La vita nuova",
+      "author": "Dante Alighieri",
+      "language": "it",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/71218",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Поэзия и эпос",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/71218"
+    },
+    {
+      "path": "it/pg-56958.epub",
+      "title": "L'umorismo",
+      "author": "Luigi Pirandello",
+      "language": "it",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/56958",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика итальянской литературы",
+        "Юмор и сатира",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/56958"
+    },
+    {
+      "path": "pt/sbc-0327.epub",
+      "title": "Contando os animais",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "pt",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0327_contando-os-animais.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Translators without Borders, Debora Santos, Priscilla Freitas de Oliveira",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0087.epub",
+      "title": "Eu gosto de ler",
+      "author": "Letta Machoga",
+      "language": "pt",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0087_eu-gosto-de-ler.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Translators without Borders, Marcella Selwyn, Priscilla Freitas de Oliveira",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0087/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0001.epub",
+      "title": "Um homem muito alto",
+      "author": "Cornelius Gulere",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0001_um-homem-muito-alto.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Priscilla Freitas de Oliveira",
+      "illustrator": "Catherine Groenewald",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0001/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0095.epub",
+      "title": "Zama é demais!",
+      "author": "Michael Oguttu",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0095_zama-%C3%A9-demais.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Priscilla Freitas de Oliveira",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0156.epub",
+      "title": "O crocodilo faminto",
+      "author": "Christian G.",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0156_o-crocodilo-faminto.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Translators without Borders, Isabel Ferreira, Priscilla Freitas de Oliveira",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0296.epub",
+      "title": "Tom, o vendedor de bananas",
+      "author": "Humphreys Odunga",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0296_tom-o-vendedor-de-bananas.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Translators without Borders, Carolina Iazzetta Alves, Priscilla Freitas de Oliveira",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0210.epub",
+      "title": "Tingi e as vacas",
+      "author": "Ingrid Schechter",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0210_tingi-e-as-vacas.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Translators without Borders, Isabel Ferreira, Priscilla Freitas de Oliveira",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg"
+    },
+    {
+      "path": "pt/sbc-0342.epub",
+      "title": "Castigo",
+      "author": "Adelheid Marie Bwire",
+      "language": "pt",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pt/0342_castigo.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Translators without Borders, Nádia Morais, Priscilla Freitas de Oliveira",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg"
+    },
+    {
+      "path": "pt/pg-16429.epub",
+      "title": "Contos para a infância",
+      "author": "Guerra Junqueiro",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/16429",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/16429"
+    },
+    {
+      "path": "pt/pg-16384.epub",
+      "title": "O Mandarim",
+      "author": "Eça de Queirós",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/16384",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/16384"
+    },
+    {
+      "path": "pt/pg-16443.epub",
+      "title": "Uma família ingleza: Scenas da vida do Porto",
+      "author": "Júlio Dinis",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/16443",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/16443"
+    },
+    {
+      "path": "pt/pg-16428.epub",
+      "title": "Os fidalgos da Casa Mourisca / Chronica da aldeia",
+      "author": "Júlio Dinis",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/16428",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/16428"
+    },
+    {
+      "path": "pt/pg-17927.epub",
+      "title": "A Queda d'um Anjo: Romance",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/17927",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/17927"
+    },
+    {
+      "path": "pt/pg-20574.epub",
+      "title": "O Mysterio da Estrada de Cintra. Cartas ao Diário de Noticias",
+      "author": "Eça de Queirós, Ramalho Ortigão",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/20574",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения и детективы"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/20574"
+    },
+    {
+      "path": "pt/pg-53101.epub",
+      "title": "A mão e a luva",
+      "author": "Machado de Assis",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/53101",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/53101"
+    },
+    {
+      "path": "pt/pg-67162.epub",
+      "title": "Helena",
+      "author": "Machado de Assis",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/67162",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/67162"
+    },
+    {
+      "path": "pt/pg-67594.epub",
+      "title": "A Intrusa",
+      "author": "Júlia Lopes de Almeida",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/67594",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/67594"
+    },
+    {
+      "path": "pt/pg-24411.epub",
+      "title": "Miragaia",
+      "author": "Almeida Garrett",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/24411",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/24411"
+    },
+    {
+      "path": "pt/pg-26913.epub",
+      "title": "O Assassino de Macario: Comedia em tres actos",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/26913",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/26913"
+    },
+    {
+      "path": "pt/pg-18220.epub",
+      "title": "A Cidade e as Serras",
+      "author": "Eça de Queirós",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/18220",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/18220"
+    },
+    {
+      "path": "pt/pg-17591.epub",
+      "title": "Frei Luís de Sousa",
+      "author": "Almeida Garrett",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/17591",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/17591"
+    },
+    {
+      "path": "pt/pg-24401.epub",
+      "title": "Viagens na Minha Terra",
+      "author": "Almeida Garrett",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/24401",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/24401"
+    },
+    {
+      "path": "pt/pg-25641.epub",
+      "title": "Cartas de Inglaterra",
+      "author": "Eça de Queirós",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/25641",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Мемуары и путешествия",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/25641"
+    },
+    {
+      "path": "pt/pg-57001.epub",
+      "title": "Papéis avulsos",
+      "author": "Machado de Assis",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/57001",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/57001"
+    },
+    {
+      "path": "pt/pg-67740.epub",
+      "title": "Iracema / com uma noticia biographica do auctor",
+      "author": "José Martiniano de Alencar",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/67740",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/67740"
+    },
+    {
+      "path": "pt/pg-69187.epub",
+      "title": "O Cortiço",
+      "author": "Aluísio Azevedo",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/69187",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/69187"
+    },
+    {
+      "path": "pt/pg-55682.epub",
+      "title": "Quincas Borba",
+      "author": "Machado de Assis",
+      "language": "pt",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/55682",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/55682"
+    },
+    {
+      "path": "pt/pg-27236.epub",
+      "title": "Os Lusíadas",
+      "author": "Luís de Camões",
+      "language": "pt",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/27236",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/27236"
+    },
+    {
+      "path": "sv/sbc-0302.epub",
+      "title": "Eld",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "sv",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0302_eld.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Emma Zarrat",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg"
+    },
+    {
+      "path": "sv/sbc-0327.epub",
+      "title": "Att räkna djur",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "sv",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0327_att-r%C3%A4kna-djur.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Monica Bravo Granström",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg"
+    },
+    {
+      "path": "sv/sbc-0008.epub",
+      "title": "Vad gör du?",
+      "author": "Nina Orange",
+      "language": "sv",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0008_vad-g%C3%B6r-du.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Helena Englund-Sarkees",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0008/01.jpg"
+    },
+    {
+      "path": "sv/sbc-0087.epub",
+      "title": "Jag gillar att läsa!",
+      "author": "Letta Machoga",
+      "language": "sv",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0087_jag-gillar-att-l%C3%A4sa.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Espen Stranger-Johannessen",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0087/01.jpg"
+    },
+    {
+      "path": "sv/sbc-0001.epub",
+      "title": "En mycket lång man",
+      "author": "Cornelius Gulere",
+      "language": "sv",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0001_en-mycket-l%C3%A5ng-man.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Espen Stranger-Johannessen",
+      "illustrator": "Catherine Groenewald",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0001/01.jpg"
+    },
+    {
+      "path": "sv/sbc-0004.epub",
+      "title": "Get, Hund och Ko",
+      "author": "Fabian Wakholi",
+      "language": "sv",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0004_get-hund-och-ko.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Erika Braas",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0004/01.jpg"
+    },
+    {
+      "path": "sv/sbc-0095.epub",
+      "title": "Zama är bäst!",
+      "author": "Michael Oguttu",
+      "language": "sv",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0095_zama-%C3%A4r-b%C3%A4st.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Emma Zarrat",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg"
+    },
+    {
+      "path": "sv/sbc-0156.epub",
+      "title": "Den hungriga krokodilen",
+      "author": "Christian G.",
+      "language": "sv",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/global-asp/blob/f2c47ccb16e64040cff180a8efbb088eb2d225de/sv/0156_den-hungriga-krokodilen.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Espen Stranger-Johannessen",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg"
+    },
+    {
+      "path": "sv/pg-52780.epub",
+      "title": "Sagor af Z. Topelius.",
+      "author": "Zacharias Topelius",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/52780",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/52780"
+    },
+    {
+      "path": "sv/pg-51440.epub",
+      "title": "Valda Berättelser / With Notes and Vocabulary",
+      "author": "Selma Lagerlöf",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/51440",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Адаптированные книги"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/51440"
+    },
+    {
+      "path": "sv/pg-9827.epub",
+      "title": "De vandrande djäknarne",
+      "author": "Viktor Rydberg",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/9827",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/9827"
+    },
+    {
+      "path": "sv/pg-15703.epub",
+      "title": "Modern: En Berättelse",
+      "author": "Victoria Benedictsson, Axel Lundegård",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/15703",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/15703"
+    },
+    {
+      "path": "sv/pg-14073.epub",
+      "title": "Berättelser från Finland",
+      "author": "Ina Lange",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/14073",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/14073"
+    },
+    {
+      "path": "sv/pg-51479.epub",
+      "title": "Friaren från landet: Lustspel",
+      "author": "Johan Ludvig Runeberg",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/51479",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/51479"
+    },
+    {
+      "path": "sv/pg-54184.epub",
+      "title": "Snövit barnens julkalender 1918",
+      "author": "Flera författare",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/54184",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/54184"
+    },
+    {
+      "path": "sv/pg-56757.epub",
+      "title": "Kloka Maja och andra berättelser",
+      "author": "Frans Hedberg",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/56757",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/56757"
+    },
+    {
+      "path": "sv/pg-48988.epub",
+      "title": "Granriskojan: Novell",
+      "author": "Axel Gabriel Ingelius",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/48988",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/48988"
+    },
+    {
+      "path": "sv/pg-46538.epub",
+      "title": "Familjen i dalen: Berättelse",
+      "author": "Emilie Flygare-Carlén",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/46538",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/46538"
+    },
+    {
+      "path": "sv/pg-57993.epub",
+      "title": "Kolarflickan eller En Wandring i Norrland: Novell",
+      "author": "G. H. Mellin",
+      "language": "sv",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/57993",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/57993"
+    },
+    {
+      "path": "sv/pg-30078.epub",
+      "title": "Hemsöborna",
+      "author": "August Strindberg",
+      "language": "sv",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/30078",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/30078"
+    },
+    {
+      "path": "sv/pg-57052.epub",
+      "title": "Röda rummet: Skildringar ur artist- och författarlivet",
+      "author": "August Strindberg",
+      "language": "sv",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/57052",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/57052"
+    },
+    {
+      "path": "sv/pg-39147.epub",
+      "title": "Bannlyst",
+      "author": "Selma Lagerlöf",
+      "language": "sv",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/39147",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/39147"
+    },
+    {
+      "path": "sv/pg-21862.epub",
+      "title": "Förvillelser",
+      "author": "Hjalmar Söderberg",
+      "language": "sv",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/21862",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/21862"
+    },
+    {
+      "path": "sv/pg-75504.epub",
+      "title": "Gustaf Fröding",
+      "author": "Ida Bäckmann",
+      "language": "sv",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/75504",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Мемуары и путешествия"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/75504"
+    },
+    {
+      "path": "sv/pg-15724.epub",
+      "title": "Vi Bookar, Krokar och Rothar: Ur en stadskrönika",
+      "author": "Hjalmar Bergman",
+      "language": "sv",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/15724",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/15724"
+    },
+    {
+      "path": "sv/pg-52266.epub",
+      "title": "Sigrid Liljeholm: Roman",
+      "author": "Fredrika Charlotta Tengström Runeberg",
+      "language": "sv",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/52266",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/52266"
+    },
+    {
+      "path": "sv/pg-47543.epub",
+      "title": "Ett land i kamp: Dikter",
+      "author": "Jarl Hemmer",
+      "language": "sv",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/47543",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/47543"
+    },
+    {
+      "path": "sv/pg-77933.epub",
+      "title": "Dikter",
+      "author": "Edith Södergran",
+      "language": "sv",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/77933",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/77933"
+    },
+    {
+      "path": "pl/sbc-0302.epub",
+      "title": "Ogień",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "pl",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0302_ogie%C5%84.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0327.epub",
+      "title": "Liczymy zwierzęta",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "pl",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0327_liczymy-zwierz%C4%99ta.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0004.epub",
+      "title": "Koza, Pies i Krowa",
+      "author": "Fabian Wakholi",
+      "language": "pl",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0004_koza-pies-i-krowa.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Marleen Visser, Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0004/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0095.epub",
+      "title": "Zama jest świetna!",
+      "author": "Michael Oguttu",
+      "language": "pl",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0095_zama-jest-%C5%9Bwietna.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0156.epub",
+      "title": "Głodny krokodyl",
+      "author": "Christian G.",
+      "language": "pl",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0156_g%C5%82odny-krokodyl.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0296.epub",
+      "title": "Tom – sprzedawca bananów",
+      "author": "Humphreys Odunga",
+      "language": "pl",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0296_tom-sprzedawca-banan%C3%B3w.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0210.epub",
+      "title": "Tingi i krowy",
+      "author": "Ingrid Schechter",
+      "language": "pl",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0210_tingi-i-krowy.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg"
+    },
+    {
+      "path": "pl/sbc-0342.epub",
+      "title": "Kara",
+      "author": "Adelheid Marie Bwire",
+      "language": "pl",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/pl/0342_kara.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aleksandra Migorska",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg"
+    },
+    {
+      "path": "pl/pg-34079.epub",
+      "title": "Tajemnica Baskerville'ów: dziwne przygody Sherlocka Holmes",
+      "author": "Arthur Conan Doyle",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://www.gutenberg.org/ebooks/34079",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Приключения и детективы"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/34079"
+    },
+    {
+      "path": "pl/wl-katarynka.epub",
+      "title": "Katarynka",
+      "author": "Bolesław Prus",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/katarynka/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-kamizelka.epub",
+      "title": "Kamizelka",
+      "author": "Bolesław Prus",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/kamizelka/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-antek.epub",
+      "title": "Antek",
+      "author": "Bolesław Prus",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/antek/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-latarnik.epub",
+      "title": "Latarnik",
+      "author": "Henryk Sienkiewicz",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/latarnik/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-janko-muzykant.epub",
+      "title": "Janko Muzykant",
+      "author": "Henryk Sienkiewicz",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/janko-muzykant/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-nasza-szkapa.epub",
+      "title": "Nasza szkapa",
+      "author": "Maria Konopnicka",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/nasza-szkapa/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-mendel-gdanski.epub",
+      "title": "Mendel Gdański",
+      "author": "Maria Konopnicka",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/mendel-gdanski/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-moralnosc-pani-dulskiej.epub",
+      "title": "Moralność pani Dulskiej",
+      "author": "Gabriela Zapolska",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/moralnosc-pani-dulskiej/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-zemsta.epub",
+      "title": "Zemsta",
+      "author": "Aleksander Fredro",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/zemsta/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-syzyfowe-prace.epub",
+      "title": "Syzyfowe prace",
+      "author": "Stefan Żeromski",
+      "language": "pl",
+      "cefr": "B1-B2",
+      "source": "https://wolnelektury.pl/katalog/lektura/syzyfowe-prace/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/pg-30407.epub",
+      "title": "O odkryciach i wynalazkach / Odczyt popularny wypowiedziany dnia 23 marca 1873 r.",
+      "author": "Bolesław Prus",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/30407",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Научно-популярная литература",
+        "Философия и эссе"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/30407"
+    },
+    {
+      "path": "pl/pg-34635.epub",
+      "title": "Menazerya ludzka",
+      "author": "Gabriela Zapolska",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/34635",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/34635"
+    },
+    {
+      "path": "pl/wl-stara-basn.epub",
+      "title": "Stara baśń",
+      "author": "Józef Ignacy Kraszewski",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://wolnelektury.pl/katalog/lektura/stara-basn/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "sourceVolumes": [
+        "https://wolnelektury.pl/katalog/lektura/stara-basn-tom-pierwszy/",
+        "https://wolnelektury.pl/katalog/lektura/stara-basn-tom-drugi/",
+        "https://wolnelektury.pl/katalog/lektura/stara-basn-tom-trzeci/"
+      ],
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-lalka.epub",
+      "title": "Lalka",
+      "author": "Bolesław Prus",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://wolnelektury.pl/katalog/lektura/lalka/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "sourceVolumes": [
+        "https://wolnelektury.pl/katalog/lektura/lalka-tom-pierwszy/",
+        "https://wolnelektury.pl/katalog/lektura/lalka-tom-drugi/"
+      ],
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-nad-niemnem.epub",
+      "title": "Nad Niemnem",
+      "author": "Eliza Orzeszkowa",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://wolnelektury.pl/katalog/lektura/nad-niemnem/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "sourceVolumes": [
+        "https://wolnelektury.pl/katalog/lektura/nad-niemnem-tom-pierwszy/",
+        "https://wolnelektury.pl/katalog/lektura/nad-niemnem-tom-drugi/",
+        "https://wolnelektury.pl/katalog/lektura/nad-niemnem-tom-trzeci/"
+      ],
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-przedwiosnie.epub",
+      "title": "Przedwiośnie",
+      "author": "Stefan Żeromski",
+      "language": "pl",
+      "cefr": "C1",
+      "source": "https://wolnelektury.pl/katalog/lektura/przedwiosnie/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/pg-35301.epub",
+      "title": "Łąka",
+      "author": "Bolesław Leśmian",
+      "language": "pl",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/35301",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "coverSource": "https://www.gutenberg.org/ebooks/35301"
+    },
+    {
+      "path": "pl/wl-kordian.epub",
+      "title": "Kordian",
+      "author": "Juliusz Słowacki",
+      "language": "pl",
+      "cefr": "C2",
+      "source": "https://wolnelektury.pl/katalog/lektura/kordian/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "pl/wl-wesele.epub",
+      "title": "Wesele",
+      "author": "Stanisław Wyspiański",
+      "language": "pl",
+      "cefr": "C2",
+      "source": "https://wolnelektury.pl/katalog/lektura/wesele/",
+      "rights": "Public domain (original Polish text); Wolne Lektury editorial materials: Free Art License 1.3.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия"
+      ],
+      "changes": "Tekst z wydania Wolnych Lektur w nowym składzie EPUB.",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/sbc-0302.epub",
+      "title": "火",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "ja",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0302_%E7%81%AB.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Chihiro Kato",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0327.epub",
+      "title": "動物を数える",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "ja",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0327_%E5%8B%95%E7%89%A9%E3%82%92%E6%95%B0%E3%81%88%E3%82%8B.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Mariko Tani",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0095.epub",
+      "title": "ザーマはすごいよ！",
+      "author": "Michael Oguttu",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0095_%E3%82%B6%E3%83%BC%E3%83%9E%E3%81%AF%E3%81%99%E3%81%94%E3%81%84%E3%82%88.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Yoko Katakura",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0156.epub",
+      "title": "はらぺこのワニ",
+      "author": "Christian G.",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0156_%E3%81%AF%E3%82%89%E3%81%BA%E3%81%93%E3%81%AE%E3%83%AF%E3%83%8B.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Hiromi K. Shimizu",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0296.epub",
+      "title": "バナナ売りのトム",
+      "author": "Humphreys Odunga",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0296_%E3%83%90%E3%83%8A%E3%83%8A%E5%A3%B2%E3%82%8A%E3%81%AE%E3%83%88%E3%83%A0.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Yuko Ari",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0210.epub",
+      "title": "ティンギと牛たち",
+      "author": "Ingrid Schechter",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0210_%E3%83%86%E3%82%A3%E3%83%B3%E3%82%AE%E3%81%A8%E7%89%9B%E3%81%9F%E3%81%A1.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Shoko Miyaguchi",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0342.epub",
+      "title": "お仕置き",
+      "author": "Adelheid Marie Bwire",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0342_%E3%81%8A%E4%BB%95%E7%BD%AE%E3%81%8D.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Noriko Shibata",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg"
+    },
+    {
+      "path": "ja/sbc-0089.epub",
+      "title": "草木に話しかけるカライ",
+      "author": "Ursula Nafula",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ja/0089_%E8%8D%89%E6%9C%A8%E3%81%AB%E8%A9%B1%E3%81%97%E3%81%8B%E3%81%91%E3%82%8B%E3%82%AB%E3%83%A9%E3%82%A4.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Aiko Komatsu",
+      "illustrator": "Jesse Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0089/01.jpg"
+    },
+    {
+      "path": "ja/aozora-4723.epub",
+      "title": "飴だま",
+      "author": "新美南吉",
+      "language": "ja",
+      "cefr": "A1-A2",
+      "source": "https://www.aozora.gr.jp/cards/000121/card4723.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "editionBase": "ごんぎつね　新美南吉童話作品集1",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-211.epub",
+      "title": "一房の葡萄",
+      "author": "有島武郎",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000025/card211.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "editionBase": "赤い鳥傑作集",
+      "authoring": "「赤い鳥」1920（大正9）年8月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-42.epub",
+      "title": "鼻",
+      "author": "芥川龍之介",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000879/card42.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "editionBase": "芥川龍之介全集1",
+      "authoring": "「新思潮」1916（大正5）年2月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-43752.epub",
+      "title": "どんぐりと山猫",
+      "author": "宮沢賢治",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000081/card43752.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "editionBase": "注文の多い料理店",
+      "authoring": "「イーハトヴ童話　注文の多い料理店」盛岡市杜陵出版部・東京光原社、1924（大正13）年12月1日",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-43754.epub",
+      "title": "注文の多い料理店",
+      "author": "宮沢賢治",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000081/card43754.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература",
+        "Фантастика"
+      ],
+      "editionBase": "注文の多い料理店",
+      "authoring": "「イーハトヴ童話　注文の多い料理店」盛岡市杜陵出版部・東京光原社、1924（大正13）年12月1日",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-470.epub",
+      "title": "セロ弾きのゴーシュ",
+      "author": "宮沢賢治",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000081/card470.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "editionBase": "新編　銀河鉄道の夜",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-51005.epub",
+      "title": "赤いろうそくと人魚",
+      "author": "小川未明",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/001475/card51005.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика",
+        "Сказки и детская литература"
+      ],
+      "editionBase": "定本小川未明童話全集　1",
+      "authoring": "「東京朝日新聞」1921（大正10）年2月16日～20日",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-51034.epub",
+      "title": "野ばら",
+      "author": "小川未明",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/001475/card51034.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "editionBase": "定本小川未明童話全集　2",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-628.epub",
+      "title": "ごん狐",
+      "author": "新美南吉",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000121/card628.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "editionBase": "新美南吉童話集",
+      "authoring": "「赤い鳥　復刊第三巻第一号」1932（昭和7）年1月号",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-637.epub",
+      "title": "手袋を買いに",
+      "author": "新美南吉",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000121/card637.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "editionBase": "新美南吉童話集",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-92.epub",
+      "title": "蜘蛛の糸",
+      "author": "芥川龍之介",
+      "language": "ja",
+      "cefr": "B1-B2",
+      "source": "https://www.aozora.gr.jp/cards/000879/card92.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика"
+      ],
+      "editionBase": "芥川龍之介全集2",
+      "authoring": "「赤い鳥」1918（大正7）年7月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-1293.epub",
+      "title": "半七捕物帳 お文の魂",
+      "author": "岡本綺堂",
+      "language": "ja",
+      "cefr": "C1",
+      "source": "https://www.aozora.gr.jp/cards/000082/card1293.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения и детективы"
+      ],
+      "editionBase": "時代推理小説　半七捕物帳（一）",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-179.epub",
+      "title": "藪の中",
+      "author": "芥川龍之介",
+      "language": "ja",
+      "cefr": "C1",
+      "source": "https://www.aozora.gr.jp/cards/000879/card179.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения и детективы"
+      ],
+      "editionBase": "芥川龍之介全集4",
+      "authoring": "「新潮」1922（大正11）年1月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-456.epub",
+      "title": "銀河鉄道の夜",
+      "author": "宮沢賢治",
+      "language": "ja",
+      "cefr": "C1",
+      "source": "https://www.aozora.gr.jp/cards/000081/card456.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика"
+      ],
+      "editionBase": "新編　銀河鉄道の夜",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-689.epub",
+      "title": "山椒大夫",
+      "author": "森鴎外",
+      "language": "ja",
+      "cefr": "C1",
+      "source": "https://www.aozora.gr.jp/cards/000129/card689.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "editionBase": "日本の文学　3　森鴎外（二）",
+      "authoring": "「中央公論」1915（大正4）年1月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-752.epub",
+      "title": "坊っちゃん",
+      "author": "夏目漱石",
+      "language": "ja",
+      "cefr": "C1",
+      "source": "https://www.aozora.gr.jp/cards/000148/card752.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "editionBase": "ちくま日本文学全集　夏目漱石",
+      "authoring": "「ホトトギス」1906（明治39）年4月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-773.epub",
+      "title": "こころ",
+      "author": "夏目漱石",
+      "language": "ja",
+      "cefr": "C1",
+      "source": "https://www.aozora.gr.jp/cards/000148/card773.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "editionBase": "こころ",
+      "authoring": "「朝日新聞」1914（大正3）年4～8月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-43537.epub",
+      "title": "病牀六尺",
+      "author": "正岡子規",
+      "language": "ja",
+      "cefr": "C2",
+      "source": "https://www.aozora.gr.jp/cards/000305/card43537.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия"
+      ],
+      "editionBase": "病牀六尺",
+      "authoring": "「日本」1902（明治35）年5月5日～9月17日（「病牀六尺未定稿」の初出は「子規全集 第十四巻」アルス1926（大正15）年8月）",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-56041.epub",
+      "title": "たけくらべ",
+      "author": "樋口一葉",
+      "language": "ja",
+      "cefr": "C2",
+      "source": "https://www.aozora.gr.jp/cards/000064/card56041.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "editionBase": "にごりえ・たけくらべ",
+      "authoring": "「文学界」文学界雑誌社、1895（明治28）年1～3、8、11、12月、1896（明治29）年1月",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "ja/aozora-58126.epub",
+      "title": "舞姫",
+      "author": "森鴎外",
+      "language": "ja",
+      "cefr": "C2",
+      "source": "https://www.aozora.gr.jp/cards/000129/card58126.html",
+      "rights": "Public domain (original text in Japan); source: 青空文庫",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "editionBase": "舞姫",
+      "authoring": "「國民之友第六拾九號」民友社、1890（明治23）年1月3日",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/sbc-0302.epub",
+      "title": "火",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "zh-CN",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0302_%E7%81%AB.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "dohliam",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/sbc-0327.epub",
+      "title": "数数动物",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "zh-CN",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0327_%E6%95%B0%E6%95%B0%E5%8A%A8%E7%89%A9.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "dohliam",
+      "illustrator": "Rob Owen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/sbc-0095.epub",
+      "title": "赞玛很棒！",
+      "author": "Michael Oguttu",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0095_%E8%B5%9E%E7%8E%9B%E5%BE%88%E6%A3%92.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "dohliam",
+      "illustrator": "Vusi Malindi",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/sbc-0156.epub",
+      "title": "很饿的鳄鱼",
+      "author": "Christian G.",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0156_%E5%BE%88%E9%A5%BF%E7%9A%84%E9%B3%84%E9%B1%BC.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "dohliam",
+      "illustrator": "Wiehan de Jager",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0156/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/sbc-0296.epub",
+      "title": "卖香蕉的汤姆",
+      "author": "Humphreys Odunga",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0296_%E5%8D%96%E9%A6%99%E8%95%89%E7%9A%84%E6%B1%A4%E5%A7%86.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Vicky Liu",
+      "illustrator": "Zablon Alex Nguku",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0296/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/sbc-0210.epub",
+      "title": "丁吉和奶牛",
+      "author": "Ingrid Schechter",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0210_%E4%B8%81%E5%90%89%E5%92%8C%E5%A5%B6%E7%89%9B.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Vicky Liu",
+      "illustrator": "Ingrid Schechter",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0210/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/sbc-0342.epub",
+      "title": "惩罚",
+      "author": "Adelheid Marie Bwire",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0342_%E6%83%A9%E7%BD%9A.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "dohliam",
+      "illustrator": "Melany Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0342/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/sbc-0089.epub",
+      "title": "和植物聊天的卡莱",
+      "author": "Ursula Nafula",
+      "language": "zh-CN",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/zh/0089_%E5%92%8C%E6%A4%8D%E7%89%A9%E8%81%8A%E5%A4%A9%E7%9A%84%E5%8D%A1%E8%8E%B1.md",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Vicky Liu",
+      "illustrator": "Jesse Pietersen",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0089/01.jpg",
+      "changes": "使用 OpenCC 统一为简体字。"
+    },
+    {
+      "path": "zh-CN/ws-kong-yiji.epub",
+      "title": "孔乙己",
+      "author": "鲁迅",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=2605389",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-guxiang.epub",
+      "title": "故乡",
+      "author": "鲁迅",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=2570945",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-yijian-xiaoshi.epub",
+      "title": "一件小事",
+      "author": "鲁迅",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=10675925",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-shexi.epub",
+      "title": "社戏",
+      "author": "鲁迅",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=10605419",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-beiying.epub",
+      "title": "背影",
+      "author": "朱自清",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=2570094",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-hetang.epub",
+      "title": "荷塘月色",
+      "author": "朱自清",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=2570152",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-luohuasheng.epub",
+      "title": "落花生",
+      "author": "许地山",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=2110741",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-kangqiao.epub",
+      "title": "再别康桥",
+      "author": "徐志摩",
+      "language": "zh-CN",
+      "cefr": "B1-B2",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=10034898",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-23950.epub",
+      "title": "三国演义",
+      "author": "罗贯中",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/23950",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-23863.epub",
+      "title": "水浒传",
+      "author": "施耐庵",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/23863",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Приключения"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-23962.epub",
+      "title": "西游记",
+      "author": "吴承恩",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/23962",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика",
+        "Приключения"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-24047.epub",
+      "title": "世说新语",
+      "author": "刘义庆",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/24047",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-23850.epub",
+      "title": "老残游记",
+      "author": "刘鹗",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/23850",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-51828.epub",
+      "title": "聊斋志异",
+      "author": "蒲松龄",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://www.gutenberg.org/ebooks/51828",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Ужасы и мистика",
+        "Фантастика"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-yao.epub",
+      "title": "药",
+      "author": "鲁迅",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=2523886",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/ws-mingmingniao.epub",
+      "title": "命命鸟",
+      "author": "许地山",
+      "language": "zh-CN",
+      "cefr": "C1",
+      "source": "https://zh.wikisource.org/w/index.php?oldid=2112309",
+      "rights": "Public domain (original text); Wikisource transcription: CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "changes": "采用维基文库贡献者的转录文本，统一为简体字并重新排版。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-24264.epub",
+      "title": "红楼梦",
+      "author": "曹雪芹",
+      "language": "zh-CN",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/24264",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-52276.epub",
+      "title": "窦娥冤",
+      "author": "关汉卿",
+      "language": "zh-CN",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/52276",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия",
+        "Любовь и драма"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-25288.epub",
+      "title": "山海经",
+      "author": "佚名",
+      "language": "zh-CN",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/25288",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика",
+        "Мемуары и путешествия"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
+    },
+    {
+      "path": "zh-CN/pg-23839.epub",
+      "title": "论语",
+      "author": "孔子弟子及再传弟子",
+      "language": "zh-CN",
+      "cefr": "C2",
+      "source": "https://www.gutenberg.org/ebooks/23839",
+      "rights": "Public domain in the USA.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Философия и эссе"
+      ],
+      "changes": "使用 OpenCC 从繁体转换为简体，重新排版。保留原版用词。",
+      "coverSource": "Original typographic cover created for Reader"
     }
   ]
 }
