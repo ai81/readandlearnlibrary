@@ -7273,6 +7273,430 @@
       ],
       "coverSource": "https://bookdash.org/wp-content/uploads/2015/02/a-tiny-seed_en_20200616_cover.jpg",
       "illustrator": "Maya Marshak"
+    },
+    {
+      "path": "ru/il-kostochka.epub",
+      "title": "Косточка",
+      "author": "Лев Николаевич Толстой",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://ilibrary.ru/text/5460/p.1/index.html",
+      "rights": "Общественное достояние (оригинальный текст).",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Детская литература"
+      ]
+    },
+    {
+      "path": "ru/ws-filipok.epub",
+      "title": "Филипок",
+      "author": "Лев Николаевич Толстой",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF%D0%BE%D0%BA_(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9)&oldid=5642607",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Детская литература"
+      ]
+    },
+    {
+      "path": "ru/ws-chetyre-zhelaniya.epub",
+      "title": "Четыре желания",
+      "author": "Константин Дмитриевич Ушинский",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A7%D0%B5%D1%82%D1%8B%D1%80%D0%B5_%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%A3%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9)&oldid=5645028",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Детская литература"
+      ]
+    },
+    {
+      "path": "ru/ws-tri-medvedya.epub",
+      "title": "Три медведя",
+      "author": "Лев Николаевич Толстой",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B8_%D0%BC%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D1%8F_(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9)&oldid=5647402",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ]
+    },
+    {
+      "path": "ru/ws-lyagushka-puteshestvennitsa.epub",
+      "title": "Лягушка-путешественница",
+      "author": "Всеволод Михайлович Гаршин",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%9B%D1%8F%D0%B3%D1%83%D1%88%D0%BA%D0%B0-%D0%BF%D1%83%D1%82%D0%B5%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B8%D1%86%D0%B0_(%D0%93%D0%B0%D1%80%D1%88%D0%B8%D0%BD)&oldid=4719264",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1887"
+    },
+    {
+      "path": "ru/ws-seraya-sheyka.epub",
+      "title": "Серая Шейка",
+      "author": "Дмитрий Наркисович Мамин-Сибиряк",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D1%80%D0%B0%D1%8F_%D1%88%D0%B5%D0%B9%D0%BA%D0%B0_(%D0%9C%D0%B0%D0%BC%D0%B8%D0%BD-%D0%A1%D0%B8%D0%B1%D0%B8%D1%80%D1%8F%D0%BA)&oldid=3869015",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Сказки и детская литература"
+      ],
+      "year": "1893"
+    },
+    {
+      "path": "ru/il-khameleon.epub",
+      "title": "Хамелеон",
+      "author": "Антон Павлович Чехов",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ilibrary.ru/text/463/p.1/index.html",
+      "rights": "Общественное достояние (оригинальный текст).",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Юмор и сатира"
+      ],
+      "year": "1884"
+    },
+    {
+      "path": "ru/ws-shvedskaya-spichka.epub",
+      "title": "Шведская спичка",
+      "author": "Антон Павлович Чехов",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A8%D0%B2%D0%B5%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BF%D0%B8%D1%87%D0%BA%D0%B0_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)&oldid=5618874",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Детективы и триллеры",
+        "Юмор и сатира"
+      ],
+      "year": "1884"
+    },
+    {
+      "path": "ru/ws-medved.epub",
+      "title": "Медведь",
+      "author": "Антон Павлович Чехов",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D1%8C_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)&oldid=5718680",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия",
+        "Юмор и сатира"
+      ],
+      "year": "1888"
+    },
+    {
+      "path": "ru/ws-chudesnyy-doktor.epub",
+      "title": "Чудесный доктор",
+      "author": "Александр Иванович Куприн",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A7%D1%83%D0%B4%D0%B5%D1%81%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80_(%D0%9A%D1%83%D0%BF%D1%80%D0%B8%D0%BD)&oldid=5646597",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1897"
+    },
+    {
+      "path": "ru/il-belye-nochi.epub",
+      "title": "Белые ночи",
+      "author": "Фёдор Михайлович Достоевский",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ilibrary.ru/text/29/index.html",
+      "rights": "Общественное достояние (оригинальный текст).",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "year": "1848"
+    },
+    {
+      "path": "ru/ws-chelovek-na-chasakh.epub",
+      "title": "Человек на часах",
+      "author": "Николай Семёнович Лесков",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D0%BD%D0%B0_%D1%87%D0%B0%D1%81%D0%B0%D1%85_(%D0%9B%D0%B5%D1%81%D0%BA%D0%BE%D0%B2)/%D0%9F%D0%A1%D0%A1_1902%E2%80%941903_(%D0%92%D0%A2%3A%D0%81)&oldid=2276819",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1887"
+    },
+    {
+      "path": "ru/ws-na-lune.epub",
+      "title": "На Луне",
+      "author": "Константин Эдуардович Циолковский",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9B%D1%83%D0%BD%D0%B5_(%D0%A6%D0%B8%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)&oldid=5789524",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика"
+      ],
+      "year": "1893"
+    },
+    {
+      "path": "ru/ws-asya.epub",
+      "title": "Ася",
+      "author": "Иван Сергеевич Тургенев",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%90%D1%81%D1%8F_(%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D0%B5%D0%B2)&oldid=5759963",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "year": "1858"
+    },
+    {
+      "path": "ru/ws-detstvo-nikity.epub",
+      "title": "Детство Никиты",
+      "author": "Алексей Николаевич Толстой",
+      "language": "ru",
+      "cefr": "B1-B2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%94%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%BE_%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D1%8B_(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9)&oldid=5016249",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Детская литература"
+      ]
+    },
+    {
+      "path": "ru/ws-aelita.epub",
+      "title": "Аэлита",
+      "author": "Алексей Николаевич Толстой",
+      "language": "ru",
+      "cefr": "C1",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9)&oldid=5007685",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Фантастика",
+        "Приключения"
+      ]
+    },
+    {
+      "path": "ru/ws-groza.epub",
+      "title": "Гроза",
+      "author": "Александр Николаевич Островский",
+      "language": "ru",
+      "cefr": "C1",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%93%D1%80%D0%BE%D0%B7%D0%B0_(%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)&oldid=5623383",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и драматургия",
+        "Любовь и драма"
+      ],
+      "year": "1860"
+    },
+    {
+      "path": "ru/ws-dersu-uzala.epub",
+      "title": "Дерсу Узала",
+      "author": "Владимир Клавдиевич Арсеньев",
+      "language": "ru",
+      "cefr": "C1",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%94%D0%B5%D1%80%D1%81%D1%83_%D0%A3%D0%B7%D0%B0%D0%BB%D0%B0_(%D0%90%D1%80%D1%81%D0%B5%D0%BD%D1%8C%D0%B5%D0%B2)&oldid=5792861",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия",
+        "Приключения"
+      ],
+      "year": "1923"
+    },
+    {
+      "path": "ru/az-zapiski-vracha.epub",
+      "title": "Записки врача",
+      "author": "Викентий Викентьевич Вересаев",
+      "language": "ru",
+      "cefr": "C1",
+      "source": "http://az.lib.ru/w/weresaew_w_w/text_0030.shtml",
+      "rights": "Общественное достояние (оригинальный текст).",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Мемуары и путешествия"
+      ],
+      "year": "1901"
+    },
+    {
+      "path": "ru/il-zapiski-iz-podpolya.epub",
+      "title": "Записки из подполья",
+      "author": "Фёдор Михайлович Достоевский",
+      "language": "ru",
+      "cefr": "C2",
+      "source": "https://ilibrary.ru/text/9/index.html",
+      "rights": "Общественное достояние (оригинальный текст).",
+      "edition": "classic",
+      "sections": [
+        "Классика"
+      ],
+      "year": "1864"
+    },
+    {
+      "path": "ru/ws-ledi-makbet.epub",
+      "title": "Леди Макбет Мценского уезда",
+      "author": "Николай Семёнович Лесков",
+      "language": "ru",
+      "cefr": "C1",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%9B%D0%B5%D0%B4%D0%B8_%D0%9C%D0%B0%D0%BA%D0%B1%D0%B5%D1%82_%D0%9C%D1%86%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%83%D0%B5%D0%B7%D0%B4%D0%B0_(%D0%9B%D0%B5%D1%81%D0%BA%D0%BE%D0%B2)&oldid=5803749",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Любовь и драма"
+      ],
+      "year": "1865"
+    },
+    {
+      "path": "ru/ws-anna-snegina.epub",
+      "title": "Анна Снегина",
+      "author": "Сергей Александрович Есенин",
+      "language": "ru",
+      "cefr": "C2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%90%D0%BD%D0%BD%D0%B0_%D0%A1%D0%BD%D0%B5%D0%B3%D0%B8%D0%BD%D0%B0_(%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD)&oldid=5795680",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "year": "1925"
+    },
+    {
+      "path": "ru/ws-dvenadtsat.epub",
+      "title": "Двенадцать",
+      "author": "Александр Александрович Блок",
+      "language": "ru",
+      "cefr": "C2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C_(%D0%91%D0%BB%D0%BE%D0%BA)&oldid=4792397",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Поэзия и эпос"
+      ],
+      "year": "1918"
+    },
+    {
+      "path": "ru/ws-slovo-o-polze-khimii.epub",
+      "title": "Слово о пользе химии",
+      "author": "Михаил Васильевич Ломоносов",
+      "language": "ru",
+      "cefr": "C2",
+      "source": "https://ru.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B2%D0%BE_%D0%BE_%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%B5_%D1%85%D0%B8%D0%BC%D0%B8%D0%B8_(%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2)&oldid=5566621",
+      "rights": "Общественное достояние (оригинальный текст); транскрипция Викитеки, CC BY-SA 4.0.",
+      "edition": "classic",
+      "sections": [
+        "Классика",
+        "Научно-популярная литература"
+      ],
+      "year": "1751"
+    },
+    {
+      "path": "ru/sbc-0004.epub",
+      "title": "Козёл, собака и корова",
+      "author": "Fabian Wakholi",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0004_%D0%BA%D0%BE%D0%B7%D1%91%D0%BB-%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0-%D0%B8-%D0%BA%D0%BE%D1%80%D0%BE%D0%B2%D0%B0.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Ania Voznaia",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0004/01.jpg",
+      "illustrator": "Marleen Visser, Ingrid Schechter"
+    },
+    {
+      "path": "ru/sbc-0095.epub",
+      "title": "Зама молодец!",
+      "author": "Michael Oguttu",
+      "language": "ru",
+      "cefr": "A1-A2",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0095_%D0%B7%D0%B0%D0%BC%D0%B0-%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D1%86.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Eve Mekhlis",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0095/01.jpg",
+      "illustrator": "Vusi Malindi"
+    },
+    {
+      "path": "ru/sbc-0302.epub",
+      "title": "Огонь",
+      "author": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+      "language": "ru",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0302_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Eve Mekhlis",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0302/01.jpg",
+      "illustrator": "Rob Owen"
+    },
+    {
+      "path": "ru/sbc-0327.epub",
+      "title": "Считаем животных",
+      "author": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+      "language": "ru",
+      "cefr": "A0",
+      "source": "https://github.com/global-asp/sbc-source/blob/be28dab38ac55e8eb2185edb6631b11615d02185/ru/0327_%D1%81%D1%87%D0%B8%D1%82%D0%B0%D0%B5%D0%BC-%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D1%85.md",
+      "rights": "https://creativecommons.org/licenses/by/3.0/",
+      "edition": "graded",
+      "sections": [
+        "Сказки и детская литература",
+        "Адаптированные книги"
+      ],
+      "translator": "Eve Mekhlis",
+      "coverSource": "https://github.com/global-asp/gsn-imagebank/blob/0df409752c86adc92685816e19e6085c4e4496f1/0327/01.jpg",
+      "illustrator": "Rob Owen"
     }
   ]
 }
